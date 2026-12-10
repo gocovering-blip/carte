@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akram Aroua Wappix</title>
+<meta name="claude:search" content="Carte de visite multivers d'Akram Aroua : une galaxie de particules qui forme le logo Wappix, un vortex, son équipe d'agents IA, une vidéo de présentation, Go Médias One, puis une carte de contact à enregistrer. Carte NFC ou vCard animée au scroll, fond spatial et vert lime.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--graphite:#111827;--bg:#05070d;--lime:#C7EC43;--off:#F7F7F8;--gris:#6B7280}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--off);font-family:Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.sora{font-family:Sora,Inter,sans-serif;letter-spacing:-.02em}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.75))}
+header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 16px}
+header img{width:44px;height:44px;border-radius:12px;object-fit:cover;display:block}
+header a{font-size:14px;font-weight:600;color:var(--graphite);background:var(--lime);padding:10px 16px;border-radius:99px;text-decoration:none}
+.bar{position:fixed;right:10px;top:50%;height:30vh;width:2px;transform:translateY(-50%);background:rgba(255,255,255,.1);z-index:20;border-radius:2px}
+.bar i{position:absolute;left:0;top:0;width:100%;height:0;background:var(--lime);box-shadow:0 0 10px var(--lime)}
+main{position:relative;z-index:5}
+section{position:relative}
+.sticky{position:sticky;top:0;height:100svh;display:grid;grid-template-rows:100%;place-items:center;text-align:center;padding:0 16px;overflow:hidden}
+.fx{will-change:opacity,transform}
+.eyebrow{font-size:13px;letter-spacing:.35em;text-transform:uppercase;color:var(--lime);margin-bottom:18px}
+h1{font-size:clamp(40px,8.5vw,104px);line-height:1;font-weight:800}
+h1 span,h2 span{color:var(--lime)}
+.sub{margin-top:20px;color:#b7bdc8;font-size:clamp(16px,2.2vw,20px)}
+.hint{margin-top:40px;display:inline-flex;flex-direction:column;align-items:center;gap:10px;color:var(--gris);font-size:12px;letter-spacing:.25em;text-transform:uppercase}
+.mouse{width:24px;height:38px;border:2px solid var(--gris);border-radius:14px;position:relative}
+.mouse::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--lime);animation:wheel 1.6s infinite}
+@keyframes wheel{to{opacity:0;transform:translateY(12px)}}
+.low{align-self:end;padding-bottom:12vh}
+.low p{font-family:Sora;font-weight:700;font-size:clamp(22px,4vw,40px)}
+.word{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);font-family:Sora;font-weight:800;font-size:clamp(46px,11vw,140px);opacity:0;white-space:nowrap}
+.word span{color:var(--lime)}
+.top{align-self:start;padding-top:13vh}
+h2{font-size:clamp(28px,5.5vw,60px);line-height:1.05;font-weight:800;text-shadow:0 2px 18px #05070d,0 0 40px #05070d}
+.label{position:fixed;z-index:6;left:0;top:0;pointer-events:none;opacity:0;text-align:center;transform:translate(-50%,-50%)}
+.label b{display:block;font-family:Sora;font-weight:800;font-size:clamp(16px,2.6vw,24px)}
+.label small{color:#c5cbd4;font-size:12px}
+.sites{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:860px;width:100%;margin-top:28px;text-align:left}
+.site{border-radius:18px;overflow:hidden;background:rgba(17,24,39,.6);border:1px solid rgba(199,236,67,.25);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);text-decoration:none;color:inherit;display:block;transition:transform .3s,border-color .3s}
+.site:hover{transform:translateY(-4px);border-color:var(--lime)}
+.site .chrome{display:flex;align-items:center;gap:6px;padding:9px 12px;background:rgba(255,255,255,.05);font-size:12px;color:#9aa3b0}
+.site .chrome i{width:8px;height:8px;border-radius:50%;background:#3a4354}
+.site .chrome i:first-child{background:var(--lime)}
+.site .chrome b{font-weight:500;margin-left:8px}
+.site .body{padding:16px 18px}
+.site h3{font-size:19px}
+.site p{color:#aab1bd;font-size:14px;margin-top:4px}
+.site .go{color:var(--lime);font-size:14px;font-weight:600;margin-top:10px;display:block}
+.agents{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px;width:100%;margin-top:26px}
+.agent{border-radius:16px;padding:14px 12px;background:rgba(13,18,30,.88);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.agent b{display:block;font-family:Sora;font-size:18px;color:var(--lime)}
+.agent small{display:block;color:#c5cbd4;font-size:13px;margin-top:3px;line-height:1.35}
+.agent.chief{border-color:var(--lime)}
+.agent{text-align:center}.agent img,.agent i{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 6px;border-radius:50%;border:2px solid var(--lime);object-fit:cover;background:var(--lime);color:#111827;font:800 24px/1 Sora,sans-serif;font-style:normal}
+@media (max-width:700px){.agent img,.agent i{width:44px;height:44px;font-size:18px}}
+.lead{text-shadow:0 2px 12px #05070d;color:#aab1bd;margin-top:10px;font-size:clamp(15px,2vw,18px)}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:20px 34px;border-radius:99px;background:var(--lime);color:var(--graphite);font-family:Sora;font-weight:800;font-size:clamp(18px,3vw,24px);text-decoration:none;box-shadow:0 0 50px rgba(199,236,67,.55)}
+.num{display:block;margin-top:14px;color:#c5cbd4}
+.insta{margin-top:6px;color:var(--gris);font-size:14px}
+.line{position:absolute;left:0;right:0;text-align:center;font-family:Sora;font-weight:700;font-size:clamp(22px,4vw,40px);opacity:0;padding:0 16px;pointer-events:none;will-change:opacity,transform}
+.line span{color:var(--lime)}
+.line.top{top:17%}.line.bottom{bottom:12%}
+.vidsec{position:relative;padding:14vh 16px;display:grid;justify-items:center;text-align:center}
+.vidsec h2{margin-bottom:24px}
+.vidbox{width:min(420px,88vw);aspect-ratio:9/16;max-height:78svh;border-radius:26px;overflow:hidden;border:1px solid rgba(199,236,67,.35);box-shadow:0 0 60px rgba(199,236,67,.25);background:#05070d}
+.vidbox video{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:700px){.sites{grid-template-columns:1fr;gap:10px;margin-top:18px}.site .body{padding:10px 14px}.site h3{font-size:16px}.site p{font-size:13px}.site .go{margin-top:4px;font-size:13px}.agents{gap:8px;margin-top:18px}.agent{padding:10px 8px}.agent b{font-size:15px}.agent small{font-size:11px}.bar{display:none}}
+@media (prefers-reduced-motion:reduce){.mouse::after{animation:none}}
+.vcard{width:min(420px,100%);padding:22px;border-radius:24px;background:rgba(13,18,30,.9);border:1px solid rgba(199,236,67,.45);box-shadow:0 0 60px rgba(199,236,67,.25);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);text-align:left}
+.vtop{display:flex;align-items:center;gap:14px}.vtop img{width:56px;height:56px;border-radius:14px;object-fit:cover}
+.vtop b{display:block;font-family:Sora;font-weight:800;font-size:24px}.vtop small{color:#c5cbd4;font-size:14px}
+.vlinks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.vlinks a{display:block;padding:12px;border-radius:14px;border:1px solid rgba(255,255,255,.1);text-decoration:none;color:inherit;min-height:48px}
+.vlinks a b{display:block;font-family:Sora;font-size:15px;color:var(--lime)}.vlinks a small{display:block;color:#c5cbd4;font-size:12px;overflow-wrap:anywhere}
+.save{display:flex;justify-content:center;width:100%;margin-top:16px;padding:18px}
+.gmo .agents{grid-template-columns:repeat(3,1fr)}
+#logoMid{position:fixed;opacity:0;mix-blend-mode:screen;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 72%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 72%);z-index:3}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div class="vignette"></div><img id="logoMid" src="logo.png" alt="">
+<header>
+  <img src="logo.png" alt="Wappix">
+  <a href="tel:+33749671551">Appeler</a>
+</header>
+<div class="bar"><i id="barFill"></i></div>
+
+<div class="label" id="lab0"><b>Sites</b><small>Visible sur Google</small></div>
+<div class="label" id="lab1"><b>Applis</b><small>Sur mesure</small></div>
+<div class="label" id="lab2"><b>IA</b><small>Des agents qui bossent</small></div>
+
+<main>
+  <!-- 0 galaxie -->
+  <section data-h="170">
+    <div class="sticky"><div class="fx">
+      <div class="eyebrow">Akram Aroua</div>
+      <h1>Entre dans<br>le <span>multivers</span></h1>
+      <p class="sub">Fondateur de Wappix · Apporteur d'affaires Go Médias One</p>
+      <div class="hint"><div class="mouse"></div>Scrolle</div>
+    </div></div>
+  </section>
+  <!-- 1 logo en particules -->
+  <section data-h="190">
+    <div class="sticky"><div class="fx low"><p>Tout part d'une <span style="color:var(--lime)">idée</span></p></div></div>
+  </section>
+  <!-- 2 vortex : on traverse les mots -->
+  <section data-h="340" id="tunnel">
+    <div class="sticky">
+      <div class="word">Ton <span>site</span></div>
+      <div class="word">Ton <span>appli</span></div>
+      <div class="word">Ton <span>IA</span></div>
+    </div>
+  </section>
+  <!-- 3 soleil -->
+  <section data-h="190">
+    <div class="sticky"><div class="fx low"><p>Au centre : <span style="color:var(--lime)">ton business</span></p></div></div>
+  </section>
+  <!-- 4 trois univers -->
+  <section data-h="230">
+    <div class="sticky"><div class="fx top"><h2>Trois univers<br><span>Un seul interlocuteur</span></h2></div></div>
+  </section>
+  <!-- 5 bulles / offres -->
+  <!-- 5 réalisations -->
+  <section data-h="220">
+    <div class="sticky"><div class="fx" style="width:100%;display:grid;justify-items:center">
+      <h2>Des sites <span>déjà en ligne</span></h2>
+      <div class="sites"><a class="site" href="https://gomediasone.fr" target="_blank" rel="noopener"><div class="chrome"><i></i><i></i><i></i><b>gomediasone.fr</b></div><div class="body"><h3>Go Médias One</h3><p>Films, vitrophanie, signalétique</p><span class="go">Voir le site →</span></div></a><a class="site" href="https://v-leonard.com" target="_blank" rel="noopener"><div class="chrome"><i></i><i></i><i></i><b>v-leonard.com</b></div><div class="body"><h3>Vincent Léonard</h3><p>Agent GAN, patrimoine</p><span class="go">Voir le site →</span></div></a><a class="site" href="https://eon-solutions.net" target="_blank" rel="noopener"><div class="chrome"><i></i><i></i><i></i><b>eon-solutions.net</b></div><div class="body"><h3>EON Solutions</h3><p>Agent de patrimoine</p><span class="go">Voir le site →</span></div></a></div>
+    </div></div>
+  </section>
+  <!-- 6 agents IA -->
+  <section data-h="220">
+    <div class="sticky"><div class="fx" style="width:100%;display:grid;justify-items:center">
+      <h2>Une équipe d'agents IA,<br><span>taillée pour toi</span></h2>
+      <p class="lead">Exemple : l'équipe qui fait tourner Wappix au quotidien</p>
+      <div class="agents"><div class="agent chief"><i>A</i><b>Adam</b><small>Bras droit : priorités et suivi</small></div><div class="agent"><img src="av-sam.png" alt=""><b>Sam</b><small>Mails et agenda</small></div><div class="agent"><img src="av-nina.png" alt=""><b>Nina</b><small>Devis et factures</small></div><div class="agent"><img src="av-kamil.png" alt=""><b>Kamil</b><small>Marketing et réseaux</small></div><div class="agent"><img src="av-nael.png" alt=""><b>Naël</b><small>Sites internet</small></div><div class="agent"><i>V</i><b>Vivo</b><small>Vidéos et musique</small></div><div class="agent"><img src="av-inaya.png" alt=""><b>Inaya</b><small>Closing et WhatsApp</small></div><div class="agent"><i>V</i><b>Vincent</b><small>Prospection</small></div><div class="agent"><img src="av-zoe.png" alt=""><b>Zoé</b><small>Avis Google</small></div><div class="agent"><img src="av-malik.png" alt=""><b>Malik</b><small>Comptabilité</small></div><div class="agent"><img src="av-mei.png" alt=""><b>Mei</b><small>Finances</small></div><div class="agent"><i>R</i><b>Rex</b><small>Sécurité</small></div></div>
+    </div></div>
+  </section>
+  <!-- vidéo de présentation -->
+  <section class="vidsec">
+    <h2>Wappix en <span>30 secondes</span></h2>
+    <div class="vidbox"><video src="presentation.mp4" poster="presentation-poster.jpg" controls muted autoplay loop playsinline preload="metadata"></video></div>
+  </section>
+  <!-- go medias one -->
+  <section class="vidsec gmo">
+    <h2>Go Médias <span>One</span></h2>
+    <p class="lead">Apporteur d'affaires : je vous mets en relation avec les bons poseurs et je suis votre projet de A à Z.</p>
+    <div class="agents">
+      <div class="agent"><b>Films</b><small>Solaires et bâtiment</small></div>
+      <div class="agent"><b>Vitrophanie</b><small>Vitrines et impression</small></div>
+      <div class="agent"><b>Déco</b><small>Adhésive, sans travaux</small></div>
+    </div>
+  </section>
+  <!-- 7 anneau + carte contact -->
+  <section data-h="170">
+    <div class="sticky"><div class="fx" style="width:100%;display:grid;justify-items:center">
+      <div class="vcard">
+        <div class="vtop"><img src="logo.png" alt=""><div><b>Akram Aroua</b><small>Wappix · Go Médias One</small></div></div>
+        <div class="vlinks">
+          <a href="tel:+33749671551"><b>Appeler</b><small>07 49 67 15 51</small></a>
+          <a href="https://wa.me/33749671551"><b>WhatsApp</b><small>07 49 67 15 51</small></a>
+          <a href="mailto:wappixpro@gmail.com"><b>Mail</b><small>wappixpro@gmail.com</small></a>
+          <a href="https://www.instagram.com/wappixpro/"><b>Instagram</b><small>@wappixpro</small></a>
+        </div>
+        <a class="cta save" id="save" href="akram-aroua.vcf" download="Akram-Aroua.vcf">Enregistrer mon contact</a>
+        <p class="insta">Go Médias One : gomediasone.fr · @gomediasone</p>
+      </div>
+    </div></div>
+  </section>
+</main>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var mobile=innerWidth<700;
+var secs=[].slice.call(document.querySelectorAll('main section[data-h]'));
+secs.forEach(function(s){s.style.height=s.dataset.h+'svh'});
+var fxs=secs.map(function(s){return s.querySelector('.fx')});
+var words=[].slice.call(document.querySelectorAll('.word'));
+var labs=[0,1,2].map(function(i){return document.getElementById('lab'+i)});
+var barFill=document.getElementById('barFill');
+var LINES={
+ 0:[['top','Ici, ton projet <span>prend vie</span>'],['bottom','Pas de jargon<br><span>Que du concret</span>']],
+ 1:[['top','Une <span>idée</span>'],['top','Un <span>site</span>'],['top','Des <span>clients</span>']],
+ 3:[['top','Tout tourne <span>autour de toi</span>'],['top','Pour que tes clients <span>te trouvent</span>']],
+ 4:[['bottom','Un site qui <span>travaille pour toi</span>'],['bottom','Des outils faits <span>pour ton métier</span>'],['bottom','Des agents IA qui <span>ne dorment jamais</span>']]
+};
+var lines=[];
+Object.keys(LINES).forEach(function(k){var st=secs[k].querySelector('.sticky'),L=LINES[k];
+ L.forEach(function(d,i){var el=document.createElement('div');el.className='line '+d[0];el.innerHTML=d[1];st.appendChild(el);
+  var seg=.8/L.length;lines.push({el:el,sec:+k,a:.1+i*seg,b:.1+(i+1)*seg,dir:i%2?1:-1});});});
+
+if(!window.THREE){return;}
+
+// ---------- scène ----------
+var canvas=document.getElementById('gl');
+var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:false,alpha:false});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setClearColor(0x05070d,1);
+var scene=new THREE.Scene();
+var camera=new THREE.PerspectiveCamera(60,1,.1,200);
+camera.position.set(0,0,9);
+var halfW=3,fit=1;
+function resize(){
+  var w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();
+  halfW=9*Math.tan(30*Math.PI/180)*camera.aspect; fit=Math.min(1,halfW/3.3);
+}
+resize();addEventListener('resize',resize);
+
+var N=mobile?5200:11000, NBG=Math.floor(N*.08);
+var pos=new Float32Array(N*3), col=new Float32Array(N*3);
+var s1=new Float32Array(N),s2=new Float32Array(N),s3=new Float32Array(N);
+for(var i=0;i<N;i++){
+  s1[i]=Math.random();s2[i]=Math.random();s3[i]=Math.random();
+  var r=25+Math.random()*30,th=Math.random()*6.283,ph=Math.acos(2*Math.random()-1);
+  pos[i*3]=r*Math.sin(ph)*Math.cos(th);pos[i*3+1]=r*Math.sin(ph)*Math.sin(th);pos[i*3+2]=r*Math.cos(ph)-20;
+}
+var geo=new THREE.BufferGeometry();
+geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+geo.setAttribute('color',new THREE.BufferAttribute(col,3));
+var spr=document.createElement('canvas');spr.width=spr.height=64;
+var sc=spr.getContext('2d'),gr=sc.createRadialGradient(32,32,0,32,32,32);
+gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.25,'rgba(255,255,255,.8)');gr.addColorStop(1,'rgba(255,255,255,0)');
+sc.fillStyle=gr;sc.fillRect(0,0,64,64);
+var mat=new THREE.PointsMaterial({size:mobile?.075:.06,map:new THREE.CanvasTexture(spr),vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,sizeAttenuation:true});
+scene.add(new THREE.Points(geo,mat));
+
+// ---------- couleurs ----------
+var LIME=[.78,.925,.263],WHITE=[.95,.95,.97],DIM=[.35,.38,.45];
+function mix(a,b,t){return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t]}
+
+// ---------- logo réel échantillonné en particules ----------
+var logoPts=null;
+var img=new Image();
+img.onload=function(){
+  var W=150,H=Math.round(150*img.height/img.width),c=document.createElement('canvas');c.width=W;c.height=H;
+  var x=c.getContext('2d');x.drawImage(img,0,0,W,H);
+  try{var d=x.getImageData(0,0,W,H).data;}catch(e){return;}
+  var pts=[];
+  for(var y=0;y<H*.86;y++)for(var X=0;X<W;X++){var k=(y*W+X)*4,R=d[k],G=d[k+1],B=d[k+2];
+    if((R+G+B)/3>95||(G>140&&G>B+40)) pts.push([(X/W-.5)*5.6,-(y/H-.43)*6.2,R/255,G/255,B/255]);}
+  if(pts.length) logoPts=pts;
+};
+img.src='logo.png';
+
+// ---------- formes ----------
+var bub=[];for(var b=0;b<26;b++)bub.push([(Math.random()-.5)*22,(Math.random()-.5)*12,Math.random()*70,.5+Math.random()*1.1]);
+var uniC=[[0,0,0],[0,0,0],[0,0,0]];
+function sph(i,o){var th=s1[i]*6.283,ph=Math.acos(2*s2[i]-1);o[0]=Math.sin(ph)*Math.cos(th);o[1]=Math.sin(ph)*Math.sin(th);o[2]=Math.cos(ph);}
+var tmp=[0,0,0];
+// chaque forme écrit position (o) et couleur (c)
+var shapes=[
+ function galaxy(i,t,o,c){
+   var r=.3+Math.pow(s1[i],.75)*8.5,arm=i%4,a=arm*1.5708+r*.6+(s2[i]-.5)*.7+t*.06;
+   var x=Math.cos(a)*r,z=Math.sin(a)*r,y=(s3[i]-.5)*(.25+(8.5-r)*.06);
+   var ca=Math.cos(1.05),sa=Math.sin(1.05);o[0]=x;o[1]=y*ca-z*sa;o[2]=y*sa+z*ca;
+   var m=mix(LIME,WHITE,Math.min(1,r/6));m=mix(m,DIM,s3[i]*.5);c[0]=m[0];c[1]=m[1];c[2]=m[2];
+ },
+ function logo(i,t,o,c){
+   if(!logoPts){shapes[0](i,t,o,c);return;}
+   var p=logoPts[Math.floor(s1[i]*logoPts.length)];
+   o[0]=(p[0]+(s2[i]-.5)*.035)*fit;o[1]=(p[1]+(s3[i]-.5)*.035)*fit+Math.sin(t*1.5+p[0])*.03;o[2]=(s3[i]-.5)*.25;
+   c[0]=p[2];c[1]=p[3];c[2]=p[4];
+ },
+ function vortex(i,t,o,c){
+   var z=((s1[i]*95+t*(reduce?2:16))%95)-86,a=s2[i]*6.283+z*.07+t*.3,R=1.6+s3[i]*1.7+Math.max(0,-z)*.02;
+   o[0]=Math.cos(a)*R;o[1]=Math.sin(a)*R;o[2]=z;
+   var m=s3[i]<.7?LIME:WHITE;c[0]=m[0];c[1]=m[1];c[2]=m[2];
+ },
+ function sun(i,t,o,c){
+   sph(i,o);var r=s3[i]<.72?2.1:2.1+Math.pow((s3[i]-.72)/.28,2)*2.2;r*=(1+.035*Math.sin(t*2.2+s1[i]*20))*fit;
+   var a=t*.25,x=o[0],z=o[2];o[0]=(x*Math.cos(a)-z*Math.sin(a))*r;o[2]=(x*Math.sin(a)+z*Math.cos(a))*r;o[1]*=r;
+   var m=s3[i]<.72?mix(LIME,WHITE,s2[i]*.3):mix(LIME,DIM,.4);c[0]=m[0];c[1]=m[1];c[2]=m[2];
+ },
+ function universes(i,t,o,c){
+   var k=i%3,C=uniC[k];sph(i,o);var r=(s3[i]<.85?1:1+(s3[i]-.85)*4)*fit;
+   o[0]=C[0]+o[0]*r;o[1]=C[1]+o[1]*r;o[2]=C[2]+o[2]*r;
+   var m=k==1?WHITE:LIME;m=mix(m,DIM,s3[i]*.3);c[0]=m[0];c[1]=m[1];c[2]=m[2];
+ },
+ function bubbles(i,t,o,c){
+   var B=bub[i%bub.length],z=((B[2]+t*(reduce?1:5))%70)-62;sph(i,o);
+   o[0]=B[0]+o[0]*B[3];o[1]=B[1]+o[1]*B[3];o[2]=z+o[2]*B[3];
+   var m=(i%bub.length)%3==0?WHITE:LIME;m=mix(m,DIM,s3[i]*.4);c[0]=m[0];c[1]=m[1];c[2]=m[2];
+ },
+ function network(i,t,o,c){
+   var R=Math.min(2.8,halfW-.55),q=i%9,a=(q-1)*.785+t*.15,nx=q?Math.cos(a)*R:0,ny=q?Math.sin(a)*R*.95:0;
+   if(s3[i]<.62){sph(i,o);var r=(q?.32:.5)*(s3[i]<.5?1:1.6);o[0]=nx+o[0]*r;o[1]=ny+o[1]*r;o[2]=o[2]*r;
+     var m=q?LIME:WHITE;c[0]=m[0];c[1]=m[1];c[2]=m[2];}
+   else{var u=(s1[i]+t*.25)%1;o[0]=nx*u;o[1]=ny*u;o[2]=(s2[i]-.5)*.08;var m2=mix(LIME,DIM,.45);c[0]=m2[0];c[1]=m2[1];c[2]=m2[2];}
+ },
+ function ring(i,t,o,c){
+   var R=Math.min(3.4,halfW*.9),a=s1[i]*6.283+t*.35,b=s2[i]*6.283,r=.12+s3[i]*.28;
+   o[0]=(R+r*Math.cos(b))*Math.cos(a);o[1]=(R+r*Math.cos(b))*Math.sin(a)*.95;o[2]=r*Math.sin(b);
+   var m=mix(LIME,WHITE,s3[i]*.4);c[0]=m[0];c[1]=m[1];c[2]=m[2];
+ }
+];
+function stars(i,t,o,c){
+  var th=s1[i]*6.283+t*.01,ph=Math.acos(2*s2[i]-1),r=30+s3[i]*40;
+  o[0]=r*Math.sin(ph)*Math.cos(th);o[1]=r*Math.sin(ph)*Math.sin(th)*.6;o[2]=r*Math.cos(ph)-25;
+  var v=.25+s3[i]*.35;c[0]=c[1]=c[2]=v;
+}
+
+// ---------- scroll ----------
+var lenis=null;
+if(window.Lenis&&!reduce){lenis=new Lenis({lerp:.075});}
+function smooth(e0,e1,x){x=Math.min(1,Math.max(0,(x-e0)/(e1-e0)));return x*x*(3-2*x);}
+function scrollP(){
+  var vh=innerHeight,y=scrollY,anchors=secs.map(function(s){return s.offsetTop+(s.offsetHeight-vh)*.5;});
+  if(y<=anchors[0])return 0;
+  for(var k=0;k<anchors.length-1;k++){if(y<anchors[k+1])return k+(y-anchors[k])/(anchors[k+1]-anchors[k]);}
+  return anchors.length-1;
+}
+var mx=0,my=0,tmx=0,tmy=0;
+addEventListener('pointermove',function(e){tmx=(e.clientX/innerWidth-.5);tmy=(e.clientY/innerHeight-.5);});
+
+var oA=[0,0,0],oB=[0,0,0],cA=[0,0,0],cB=[0,0,0],v3=new THREE.Vector3();
+var clock=new THREE.Clock(),P=0;
+function frame(now){
+  if(lenis)lenis.raf(now);
+  var t=clock.getElapsedTime(),vh=innerHeight;
+  var target=scrollP();P+=(target-P)*.12;
+  var last=shapes.length-1,k=Math.min(last-1,Math.floor(P)),f=smooth(.2,.8,P-k);if(P>=last){k=last-1;f=1;}
+  // centres des 3 univers
+  for(var u=0;u<3;u++){var ang=u*2.094+t*.35,R=Math.min(3,halfW-1.15*fit);uniC[u]=[Math.cos(ang)*R,Math.sin(ang*1)*.6-.4,Math.sin(ang)*R*.7];}
+  var fa=shapes[k],fb=shapes[k+1],ease=reduce?.2:.09;
+  for(var i=0;i<N;i++){
+    var g=f;
+    if(i<NBG){stars(i,t,oA,cA);g=0;}
+    else{fa(i,t,oA,cA);if(g>0)fb(i,t,oB,cB);}
+    var j=i*3;
+    pos[j]+=((oA[0]+(oB[0]-oA[0])*g)-pos[j])*ease;
+    pos[j+1]+=((oA[1]+(oB[1]-oA[1])*g)-pos[j+1])*ease;
+    pos[j+2]+=((oA[2]+(oB[2]-oA[2])*g)-pos[j+2])*ease;
+    col[j]+=((cA[0]+(cB[0]-cA[0])*g)-col[j])*.08;
+    col[j+1]+=((cA[1]+(cB[1]-cA[1])*g)-col[j+1])*.08;
+    col[j+2]+=((cA[2]+(cB[2]-cA[2])*g)-col[j+2])*.08;
+  }
+  geo.attributes.position.needsUpdate=true;geo.attributes.color.needsUpdate=true;
+
+  // caméra : parallaxe + plongée dans le vortex
+  mx+=(tmx-mx)*.05;my+=(tmy-my)*.05;
+  var dive=Math.max(0,1-Math.abs(P-2))*3.5;
+  camera.position.set(mx*1.4,-my*1+Math.sin(t*.3)*.15,9-dive);
+  camera.rotation.z=Math.sin(t*.2)*.03+(P>1.5&&P<2.5?(P-1.5)*.6:0);
+  camera.lookAt(0,0,-dive*2);
+  renderer.render(scene,camera);
+ (function(){var a=new THREE.Vector3(-2.8*fit,.43*6.2*fit,0).project(camera),b=new THREE.Vector3(2.8*fit,-.57*6.2*fit,0).project(camera);
+  var W=innerWidth,H=innerHeight,el=document.getElementById('logoMid');
+  el.style.left=((a.x+1)/2*W)+'px';el.style.top=((1-a.y)/2*H)+'px';el.style.width=((b.x-a.x)/2*W)+'px';el.style.height=((a.y-b.y)/2*H)+'px';el.style.opacity=Math.max(0,1-Math.abs(P-1)*2.6);})();
+
+
+  // textes
+  secs.forEach(function(s,idx){
+    var r=s.getBoundingClientRect(),lp=Math.min(1,Math.max(0,-r.top/(r.height-vh)));
+    var el=fxs[idx];if(!el)return;
+    var op=(idx==0?1:smooth(0,.22,lp))*(idx==secs.length-1?1:1-smooth(.78,1,lp));
+    el.style.opacity=op;el.style.transform='translateY('+((1-op)*30)+'px) scale('+(.96+op*.04)+')';
+  });
+  var tr=document.getElementById('tunnel').getBoundingClientRect(),tl=Math.min(1,Math.max(0,-tr.top/(tr.height-vh)));
+  words.forEach(function(w,q){
+    var x=(tl-q/3)*3;if(x<0||x>1){w.style.opacity=0;return;}
+    var sc=.5+Math.pow(x,2.6)*38;
+    w.style.opacity=smooth(0,.15,x)*(1-smooth(.62,.85,x));
+    w.style.transform='translateY(-50%) scale('+sc+')';
+  });
+  // étiquettes des univers
+  var lw=Math.max(0,1-Math.abs(P-4)*2.2);
+  for(var u2=0;u2<3;u2++){
+    v3.set(uniC[u2][0],uniC[u2][1]-1.35*fit,uniC[u2][2]).project(camera);
+    labs[u2].style.left=((v3.x+1)/2*innerWidth)+'px';labs[u2].style.top=((1-v3.y)/2*vh)+'px';
+    labs[u2].style.opacity=lw*(v3.z<1?1:0);
+  }
+  lines.forEach(function(l){var r=secs[l.sec].getBoundingClientRect(),lp=Math.min(1,Math.max(0,-r.top/(r.height-vh)));
+    var x=(lp-l.a)/(l.b-l.a);if(x<0||x>1){l.el.style.opacity=0;return;}
+    l.el.style.opacity=smooth(0,.25,x)*(1-smooth(.75,1,x));
+    l.el.style.transform='translateX('+(l.dir*(1-2*x)*50)+'px) scale('+(.94+.06*smooth(0,.3,x))+')';});
+  barFill.style.height=(Math.min(1,P/(shapes.length-1))*100)+'%';
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
