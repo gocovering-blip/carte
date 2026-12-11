@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belles fêtes et bonne année 2027 · Wappix</title>
+<meta name="claude:search" content="Carte de vœux animée au scroll pour les fêtes et la nouvelle année 2027 : galaxie de particules, neige, logo Wappix, chiffre 2027 et feux d'artifice, puis une carte de contact. Fond spatial sombre et vert lime, façon e-card ou carte de vœux numérique.">
+<meta name="description" content="Akram Aroua et l'équipe Wappix te souhaitent de belles fêtes et une très belle année 2027.">
+<meta property="og:title" content="Belles fêtes et bonne année 2027 ✨">
+<meta property="og:description" content="Une petite carte de vœux de toute l'équipe Wappix. Scrolle pour la découvrir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--graphite:#111827;--bg:#05070d;--lime:#C7EC43;--off:#F7F7F8;--gris:#6B7280}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--off);font-family:Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.sora{font-family:Sora,Inter,sans-serif;letter-spacing:-.02em}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.75))}
+header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 16px}
+header img{width:76px;height:76px;border-radius:12px;object-fit:cover;display:block}
+header a{font-size:17px;font-weight:700;color:var(--graphite);background:var(--lime);padding:13px 22px;border-radius:99px;text-decoration:none}
+.bar{position:fixed;right:10px;top:50%;height:30vh;width:2px;transform:translateY(-50%);background:rgba(255,255,255,.1);z-index:20;border-radius:2px}
+.bar i{position:absolute;left:0;top:0;width:100%;height:0;background:var(--lime);box-shadow:0 0 10px var(--lime)}
+main{position:relative;z-index:5}
+section{position:relative}
+.sticky{position:sticky;top:0;height:100svh;display:grid;grid-template-rows:100%;place-items:center;text-align:center;padding:0 16px;overflow:hidden}
+.fx{will-change:opacity,transform}
+.eyebrow{font-size:13px;letter-spacing:.35em;text-transform:uppercase;color:var(--lime);margin-bottom:18px}
+h1{font-size:clamp(40px,8.5vw,104px);line-height:1;font-weight:800}
+h1 span,h2 span{color:var(--lime)}
+.sub{margin-top:20px;color:#b7bdc8;font-size:clamp(16px,2.2vw,20px)}
+.hint{margin-top:44px;display:inline-flex;flex-direction:column;align-items:center;gap:12px;color:var(--lime);font-weight:700;font-size:18px;animation:blink 1.1s ease-in-out infinite;letter-spacing:.25em;text-transform:uppercase}
+.mouse{width:36px;height:58px;border:3px solid var(--lime);border-radius:20px;box-shadow:0 0 24px rgba(199,236,67,.55);position:relative}
+.mouse::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--lime);animation:wheel 1.6s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes wheel{to{opacity:0;transform:translateY(12px)}}
+.low{align-self:end;padding-bottom:12vh}
+.low p{font-family:Sora;font-weight:700;font-size:clamp(22px,4vw,40px)}
+.word{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);font-family:Sora;font-weight:800;font-size:clamp(46px,11vw,140px);opacity:0;white-space:nowrap}
+.word span{color:var(--lime)}
+.top{align-self:start;padding-top:13vh}
+h2{font-size:clamp(28px,5.5vw,60px);line-height:1.05;font-weight:800;text-shadow:0 2px 18px #05070d,0 0 40px #05070d}
+.label{position:fixed;z-index:6;left:0;top:0;pointer-events:none;opacity:0;text-align:center;transform:translate(-50%,-50%)}
+.label b{display:block;font-family:Sora;font-weight:800;font-size:clamp(16px,2.6vw,24px)}
+.label small{color:#c5cbd4;font-size:12px}
+.sites{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:860px;width:100%;margin-top:28px;text-align:left}
+.site{border-radius:18px;overflow:hidden;background:rgba(17,24,39,.6);border:1px solid rgba(199,236,67,.25);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);text-decoration:none;color:inherit;display:block;transition:transform .3s,border-color .3s}
+.site:hover{transform:translateY(-4px);border-color:var(--lime)}
+.site .chrome{display:flex;align-items:center;gap:6px;padding:9px 12px;background:rgba(255,255,255,.05);font-size:12px;color:#9aa3b0}
+.site .chrome i{width:8px;height:8px;border-radius:50%;background:#3a4354}
+.site .chrome i:first-child{background:var(--lime)}
+.site .chrome b{font-weight:500;margin-left:8px}
+.site .body{padding:16px 18px}
+.site h3{font-size:19px}
+.site p{color:#aab1bd;font-size:14px;margin-top:4px}
+.site .go{color:var(--lime);font-size:14px;font-weight:600;margin-top:10px;display:block}
+.agents{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px;width:100%;margin-top:26px}
+.agent{border-radius:16px;padding:14px 12px;background:rgba(13,18,30,.88);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.agent b{display:block;font-family:Sora;font-size:18px;color:var(--lime)}
+.agent small{display:block;color:#c5cbd4;font-size:13px;margin-top:3px;line-height:1.35}
+.agent.chief{border-color:var(--lime)}
+.agent.star{border-color:var(--lime);box-shadow:0 0 30px rgba(199,236,67,.35);grid-column:1/-1;justify-self:center;width:220px}.agent.star img{width:84px;height:84px}
+.agent{text-align:center}.agent img,.agent i{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 6px;border-radius:50%;border:2px solid var(--lime);object-fit:cover;background:var(--lime);color:#111827;font:800 24px/1 Sora,sans-serif;font-style:normal}
+@media (max-width:700px){.agent img,.agent i{width:34px;height:34px;font-size:15px;margin-bottom:2px;border-width:1.5px}.agents{display:flex!important;flex-wrap:wrap;justify-content:center;gap:6px!important;margin-top:14px!important}.agents .agent{width:calc(25% - 5px);padding:6px 3px;border-radius:12px}.agents .agent small{font-size:9px;line-height:1.2}.agents .agent b{font-size:12px}.agents .agent.star{width:40%;margin:0 30%;padding:6px}.agents .agent.star img{width:50px;height:50px}.agents .agent.star b{font-size:14px}.agents .agent.star small{font-size:11px}.lead{display:none}}
+.lead{text-shadow:0 2px 12px #05070d;color:#aab1bd;margin-top:10px;font-size:clamp(15px,2vw,18px)}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:20px 34px;border-radius:99px;background:var(--lime);color:var(--graphite);font-family:Sora;font-weight:800;font-size:clamp(18px,3vw,24px);text-decoration:none;box-shadow:0 0 50px rgba(199,236,67,.55)}
+.num{display:block;margin-top:14px;color:#c5cbd4}
+.insta{margin-top:6px;color:var(--gris);font-size:14px}
+.line{position:absolute;left:0;right:0;text-align:center;font-family:Sora;font-weight:700;font-size:clamp(22px,4vw,40px);opacity:0;padding:0 16px;pointer-events:none;will-change:opacity,transform}
+.line span{color:var(--lime)}
+.line.top{top:17%}.line.bottom{bottom:12%}
+.vidsec{position:relative;padding:14vh 16px;display:grid;justify-items:center;text-align:center}
+.vidsec h2{margin-bottom:24px}
+.vidbox{width:min(420px,88vw);aspect-ratio:9/16;max-height:78svh;border-radius:26px;overflow:hidden;border:1px solid rgba(199,236,67,.35);box-shadow:0 0 60px rgba(199,236,67,.25);background:#05070d}
+.vidbox video{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:700px){.sites{grid-template-columns:1fr;gap:10px;margin-top:18px}.site .body{padding:10px 14px}.site h3{font-size:16px}.site p{font-size:13px}.site .go{margin-top:4px;font-size:13px}.agents{gap:8px;margin-top:18px}.agent{padding:10px 8px}.agent b{font-size:15px}.agent small{font-size:11px}.bar{display:none}}
+@media (prefers-reduced-motion:reduce){.mouse::after,.hint{animation:none}}
+.bigw{width:min(46vw,190px);border-radius:28px;margin-bottom:16px;box-shadow:0 0 60px rgba(199,236,67,.35)}
+.vcard{width:min(420px,100%);padding:22px;border-radius:24px;background:rgba(13,18,30,.9);border:1px solid rgba(199,236,67,.45);box-shadow:0 0 60px rgba(199,236,67,.25);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);text-align:left}
+.vtop{display:flex;align-items:center;gap:14px}.vtop img{width:56px;height:56px;border-radius:14px;object-fit:cover}
+.vtop b{display:block;font-family:Sora;font-weight:800;font-size:24px}.vtop small{color:#c5cbd4;font-size:14px}
+.vlinks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.vlinks a{display:block;padding:12px;border-radius:14px;border:1px solid rgba(255,255,255,.1);text-decoration:none;color:inherit;min-height:48px}
+.vlinks a b{display:block;font-family:Sora;font-size:15px;color:var(--lime)}.vlinks a small{display:block;color:#c5cbd4;font-size:12px;overflow-wrap:anywhere}
+.save{display:flex;justify-content:center;width:100%;margin-top:16px;padding:18px}
+.gmo .agents{grid-template-columns:repeat(3,1fr)}
+#logoMid{position:fixed;opacity:0;mix-blend-mode:screen;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 72%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 72%);z-index:3}
+
+.team{padding:12vh 16px}
+.wish{margin-top:18px;max-width:520px;color:#c5cbd4;font-size:clamp(15px,2vw,18px);line-height:1.5}
+.cta2{display:block;text-align:center;margin-top:10px;padding:14px;border-radius:14px;border:1px dashed rgba(199,236,67,.6);color:var(--lime);text-decoration:none;font-family:Sora;font-weight:700;font-size:15px}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div class="vignette"></div><img id="logoMid" src="logo.png" alt="">
+<header>
+  <img src="logo.png" alt="Wappix">
+  <a href="https://wa.me/33616681465">Répondre</a>
+</header>
+<div class="bar"><i id="barFill"></i></div>
+
+<main>
+  <!-- 0 galaxie -->
+  <section data-h="170">
+    <div class="sticky"><div class="fx">
+      <div class="eyebrow">Wappix · fin 2026</div>
+      <h1>Belles <span>fêtes</span><br>& bonne année</h1>
+      <p class="sub">Une petite carte rien que pour toi</p>
+      <div class="hint"><div class="mouse"></div>Scrolle</div>
+    </div></div>
+  </section>
+  <!-- 1 neige -->
+  <section data-h="230">
+    <div class="sticky"><div class="fx low"><p>Cette année, <span style="color:var(--lime)">merci</span></p></div></div>
+  </section>
+  <!-- 2 logo -->
+  <section data-h="190">
+    <div class="sticky"><div class="fx low"><p>De toute l'équipe <span style="color:var(--lime)">Wappix</span></p></div></div>
+  </section>
+  <!-- 3 2027 -->
+  <section data-h="260">
+    <div class="sticky"><div class="fx top"><h2>Que <span>2027</span><br>te ressemble</h2></div></div>
+  </section>
+  <!-- 4 feux d'artifice -->
+  <section data-h="230">
+    <div class="sticky"><div class="fx"><h2>Santé, réussite<br><span>et sérénité</span></h2>
+      <p class="wish">À toi, à ta famille et à ton équipe.</p></div></div>
+  </section>
+  <!-- équipe -->
+  <section class="vidsec team">
+    <h2>Toute l'équipe <span>te salue</span></h2>
+    <p class="lead">Akram et ses agents IA, qui ne prennent jamais de vacances</p>
+    <div class="agents"><div class="agent star"><img src="av-samsam.png" alt=""><b>Samsam</b><small>Manager com</small></div><div class="agent chief"><img src="av-adam.png" alt=""><b>Adam</b><small>Bras droit</small></div><div class="agent"><img src="av-sam.png" alt=""><b>Sam</b><small>Mails et agenda</small></div><div class="agent"><img src="av-nina.png" alt=""><b>Nina</b><small>Devis</small></div><div class="agent"><img src="av-kamil.png" alt=""><b>Kamil</b><small>Réseaux</small></div><div class="agent"><img src="av-nael.png" alt=""><b>Naël</b><small>Sites</small></div><div class="agent"><img src="av-vivo.png" alt=""><b>Vivo</b><small>Vidéos</small></div><div class="agent"><img src="av-inaya.png" alt=""><b>Inaya</b><small>Clients</small></div><div class="agent"><img src="av-vincent.png" alt=""><b>Vincent</b><small>Prospection</small></div><div class="agent"><img src="av-zoe.png" alt=""><b>Zoé</b><small>Avis</small></div><div class="agent"><img src="av-malik.png" alt=""><b>Malik</b><small>Compta</small></div><div class="agent"><img src="av-mei.png" alt=""><b>Mei</b><small>Finances</small></div><div class="agent"><img src="av-rex.png" alt=""><b>Rex</b><small>Sécurité</small></div></div>
+  </section>
+  <!-- 5 anneau + carte -->
+  <section data-h="170">
+    <div class="sticky"><div class="fx" style="width:100%;display:grid;justify-items:center">
+      <img class="bigw" src="logo.png" alt="Wappix">
+      <div class="vcard">
+        <div class="vtop"><img src="logo.png" alt=""><div><b>Akram Aroua</b><small>Wappix · Sites, applis, IA</small></div></div>
+        <p class="wish" style="margin-top:14px">Merci pour cette année. On se retrouve en 2027 pour de nouveaux projets.</p>
+        <div class="vlinks">
+          <a href="tel:+33749671551"><b>Appeler</b><small>07 49 67 15 51</small></a>
+          <a href="https://wa.me/33616681465"><b>WhatsApp</b><small>06 16 68 14 65</small></a>
+          <a href="mailto:wappixpro@gmail.com"><b>Mail</b><small>wappixpro@gmail.com</small></a>
+          <a href="https://www.instagram.com/wappixpro/"><b>Instagram</b><small>@wappixpro</small></a>
+        </div>
+        <a class="cta save" href="akram-aroua.vcf" download="Akram-Aroua.vcf">Enregistrer mon contact</a>
+        <a class="cta2" href="https://wa.me/33616681465?text=Bonjour%20Akram%2C%20j%27aimerais%20une%20carte%20de%20v%C5%93ux%20comme%20la%20tienne%20pour%20ma%20bo%C3%AEte">Tu veux la même pour ta boîte ? Écris-moi ✨</a>
+      </div>
+    </div></div>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var mobile=innerWidth<700;
+var secs=[].slice.call(document.querySelectorAll('main section[data-h]'));
+secs.forEach(function(s){s.style.height=s.dataset.h+'svh'});
+var fxs=secs.map(function(s){return s.querySelector('.fx')});
+var barFill=document.getElementById('barFill');
+var LINES={
+ 0:[['bottom','Juste un petit mot<br><span>pour te dire merci</span>']],
+ 1:[['top','Merci pour ta <span>confiance</span>'],['top','Pour chaque <span>projet</span> partagé'],['top','Et chaque <span>échange</span>']],
+ 3:[['bottom','Plein de <span>nouveaux clients</span>'],['bottom','Moins de <span>paperasse</span>'],['bottom','Et de beaux <span>projets</span>']]
+};
+var lines=[];
+Object.keys(LINES).forEach(function(k){var st=secs[k].querySelector('.sticky'),L=LINES[k];
+ L.forEach(function(d,i){var el=document.createElement('div');el.className='line '+d[0];el.innerHTML=d[1];st.appendChild(el);
+  var seg=.8/L.length;lines.push({el:el,sec:+k,a:.1+i*seg,b:.1+(i+1)*seg,dir:i%2?1:-1});});});
+if(!window.THREE){return;}
+
+var canvas=document.getElementById('gl');
+var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:false,alpha:false,preserveDrawingBuffer:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setClearColor(0x05070d,1);
+var scene=new THREE.Scene();
+var camera=new THREE.PerspectiveCamera(60,1,.1,200);
+camera.position.set(0,0,9);
+var halfW=3,halfH=5,fit=1;
+function resize(){var w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();
+  halfH=9*Math.tan(30*Math.PI/180);halfW=halfH*camera.aspect;fit=Math.min(1,halfW/3.3);}
+resize();addEventListener('resize',resize);
+
+var N=mobile?5200:11000,NBG=Math.floor(N*.08);
+var pos=new Float32Array(N*3),col=new Float32Array(N*3);
+var s1=new Float32Array(N),s2=new Float32Array(N),s3=new Float32Array(N);
+for(var i=0;i<N;i++){s1[i]=Math.random();s2[i]=Math.random();s3[i]=Math.random();
+  var r=25+Math.random()*30,th=Math.random()*6.283,ph=Math.acos(2*Math.random()-1);
+  pos[i*3]=r*Math.sin(ph)*Math.cos(th);pos[i*3+1]=r*Math.sin(ph)*Math.sin(th);pos[i*3+2]=r*Math.cos(ph)-20;}
+var geo=new THREE.BufferGeometry();
+geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+geo.setAttribute('color',new THREE.BufferAttribute(col,3));
+var spr=document.createElement('canvas');spr.width=spr.height=64;
+var sc=spr.getContext('2d'),gr=sc.createRadialGradient(32,32,0,32,32,32);
+gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.25,'rgba(255,255,255,.8)');gr.addColorStop(1,'rgba(255,255,255,0)');
+sc.fillStyle=gr;sc.fillRect(0,0,64,64);
+var mat=new THREE.PointsMaterial({size:mobile?.075:.06,map:new THREE.CanvasTexture(spr),vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,sizeAttenuation:true});
+scene.add(new THREE.Points(geo,mat));
+
+var LIME=[.78,.925,.263],WHITE=[.95,.95,.97],DIM=[.35,.38,.45],GOLD=[1,.84,.45];
+function mix(a,b,t){return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t]}
+function setc(c,m){c[0]=m[0];c[1]=m[1];c[2]=m[2];}
+
+// logo réel en particules
+var logoPts=null,img=new Image();
+img.onload=function(){var W=150,H=Math.round(150*img.height/img.width),c=document.createElement('canvas');c.width=W;c.height=H;
+  var x=c.getContext('2d');x.drawImage(img,0,0,W,H);try{var d=x.getImageData(0,0,W,H).data;}catch(e){return;}
+  var pts=[];for(var y=0;y<H*.86;y++)for(var X=0;X<W;X++){var k=(y*W+X)*4,R=d[k],G=d[k+1],B=d[k+2];
+    if((R+G+B)/3>95||(G>140&&G>B+40))pts.push([(X/W-.5)*5.6,-(y/H-.43)*6.2,R/255,G/255,B/255]);}
+  if(pts.length)logoPts=pts;};
+img.src='logo.png';
+
+// "2027" en particules
+var yearPts=null;
+function makeYear(){var W=400,H=160,c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d');
+  x.fillStyle='#fff';x.font='800 150px Sora, Inter, sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText('2027',W/2,H/2+6);
+  var d=x.getImageData(0,0,W,H).data,pts=[];
+  for(var y=0;y<H;y+=2)for(var X=0;X<W;X+=2){if(d[(y*W+X)*4+3]>128)pts.push([(X/W-.5)*7.2,-(y/H-.5)*2.9]);}
+  yearPts=pts;}
+if(document.fonts&&document.fonts.load){document.fonts.load('800 150px Sora').then(makeYear,makeYear);}else makeYear();
+
+function sph(i,o){var th=s1[i]*6.283,ph=Math.acos(2*s2[i]-1);o[0]=Math.sin(ph)*Math.cos(th);o[1]=Math.sin(ph)*Math.sin(th);o[2]=Math.cos(ph);}
+var shapes=[
+ function galaxy(i,t,o,c){var r=.3+Math.pow(s1[i],.75)*8.5,arm=i%4,a=arm*1.5708+r*.6+(s2[i]-.5)*.7+t*.06;
+   var x=Math.cos(a)*r,z=Math.sin(a)*r,y=(s3[i]-.5)*(.25+(8.5-r)*.06),ca=Math.cos(1.05),sa=Math.sin(1.05);
+   o[0]=x;o[1]=y*ca-z*sa;o[2]=y*sa+z*ca;var m=mix(LIME,WHITE,Math.min(1,r/6));setc(c,mix(m,DIM,s3[i]*.5));},
+ function snow(i,t,o,c){var H=halfH*2+3,sp=reduce?.15:(.35+s3[i]*.55);
+   var y=halfH+1.5-((s2[i]*H+t*sp)%H);o[0]=(s1[i]-.5)*2.4*halfW+Math.sin(t*.8+s2[i]*20)*.25;o[1]=y;o[2]=(s3[i]-.5)*7;
+   setc(c,s3[i]<.82?mix(WHITE,DIM,s2[i]*.45):LIME);},
+ function logo(i,t,o,c){if(!logoPts){shapes[0](i,t,o,c);return;}var p=logoPts[Math.floor(s1[i]*logoPts.length)];
+   o[0]=(p[0]+(s2[i]-.5)*.035)*fit;o[1]=(p[1]+(s3[i]-.5)*.035)*fit+Math.sin(t*1.5+p[0])*.03;o[2]=(s3[i]-.5)*.25;c[0]=p[2];c[1]=p[3];c[2]=p[4];},
+ function year(i,t,o,c){if(!yearPts){shapes[1](i,t,o,c);return;}var p=yearPts[Math.floor(s1[i]*yearPts.length)],f=Math.min(1,halfW/3.9);
+   o[0]=(p[0]+(s2[i]-.5)*.04)*f;o[1]=(p[1]+(s3[i]-.5)*.04)*f-.2+Math.sin(t*1.2+p[0]*.8)*.05;o[2]=(s3[i]-.5)*.3;
+   setc(c,s3[i]<.75?LIME:mix(WHITE,GOLD,s2[i]));},
+ function fireworks(i,t,o,c){var K=7,k=i%K,per=3.2,ph=((t+k*.47)/per)%1,cyc=Math.floor((t+k*.47)/per);
+   var cx=Math.sin(k*12.9+cyc*7.1)*Math.min(2.6,halfW-.8),cy=1+Math.cos(k*4.3+cyc*3.7)*1.6;
+   sph(i,o);var R=(1.2+s3[i]*.9)*Math.sqrt(ph)*fit*1.4;o[0]=cx+o[0]*R;o[1]=cy+o[1]*R-ph*ph*1.4;o[2]=o[2]*R;
+   var fade=1-ph*.8,m=k%3==0?GOLD:(k%3==1?LIME:WHITE);setc(c,[m[0]*fade,m[1]*fade,m[2]*fade]);},
+ function ring(i,t,o,c){var R=Math.min(3.4,halfW*.9),a=s1[i]*6.283+t*.35,b=s2[i]*6.283,r=.12+s3[i]*.28;
+   o[0]=(R+r*Math.cos(b))*Math.cos(a);o[1]=(R+r*Math.cos(b))*Math.sin(a)*.95;o[2]=r*Math.sin(b);setc(c,mix(LIME,WHITE,s3[i]*.4));}
+];
+function stars(i,t,o,c){var th=s1[i]*6.283+t*.01,ph=Math.acos(2*s2[i]-1),r=30+s3[i]*40;
+  o[0]=r*Math.sin(ph)*Math.cos(th);o[1]=r*Math.sin(ph)*Math.sin(th)*.6;o[2]=r*Math.cos(ph)-25;var v=.25+s3[i]*.35;c[0]=c[1]=c[2]=v;}
+
+var lenis=null;if(window.Lenis&&!reduce){lenis=new Lenis({lerp:.075});}
+function smooth(e0,e1,x){x=Math.min(1,Math.max(0,(x-e0)/(e1-e0)));return x*x*(3-2*x);}
+function scrollP(){var vh=innerHeight,y=scrollY,anchors=secs.map(function(s){return s.offsetTop+(s.offsetHeight-vh)*.5;});
+  if(y<=anchors[0])return 0;for(var k=0;k<anchors.length-1;k++){if(y<anchors[k+1])return k+(y-anchors[k])/(anchors[k+1]-anchors[k]);}
+  return anchors.length-1;}
+var mx=0,my=0,tmx=0,tmy=0;
+addEventListener('pointermove',function(e){tmx=(e.clientX/innerWidth-.5);tmy=(e.clientY/innerHeight-.5);});
+var oA=[0,0,0],oB=[0,0,0],cA=[0,0,0],cB=[0,0,0];
+var clock=new THREE.Clock(),P=0,logoEl=document.getElementById('logoMid');
+window.__frame=function(t,forceP){
+  var vh=innerHeight,target=forceP!=null?forceP:scrollP();P=forceP!=null?forceP:P+(target-P)*.12;
+  var last=shapes.length-1,k=Math.min(last-1,Math.floor(P)),f=smooth(.2,.8,P-k);if(P>=last){k=last-1;f=1;}
+  var fa=shapes[k],fb=shapes[k+1],ease=forceP!=null?1:(reduce?.2:.09);
+  for(var i=0;i<N;i++){var g=f;if(i<NBG){stars(i,t,oA,cA);g=0;}else{fa(i,t,oA,cA);if(g>0)fb(i,t,oB,cB);}
+    var j=i*3;pos[j]+=((oA[0]+(oB[0]-oA[0])*g)-pos[j])*ease;pos[j+1]+=((oA[1]+(oB[1]-oA[1])*g)-pos[j+1])*ease;pos[j+2]+=((oA[2]+(oB[2]-oA[2])*g)-pos[j+2])*ease;
+    var ce=forceP!=null?1:.08;col[j]+=((cA[0]+(cB[0]-cA[0])*g)-col[j])*ce;col[j+1]+=((cA[1]+(cB[1]-cA[1])*g)-col[j+1])*ce;col[j+2]+=((cA[2]+(cB[2]-cA[2])*g)-col[j+2])*ce;}
+  geo.attributes.position.needsUpdate=true;geo.attributes.color.needsUpdate=true;
+  mx+=(tmx-mx)*.05;my+=(tmy-my)*.05;
+  camera.position.set(mx*1.4,-my*1+Math.sin(t*.3)*.15,9);camera.rotation.z=Math.sin(t*.2)*.03;camera.lookAt(0,0,0);
+  renderer.render(scene,camera);
+  var a=new THREE.Vector3(-2.8*fit,.43*6.2*fit,0).project(camera),b=new THREE.Vector3(2.8*fit,-.57*6.2*fit,0).project(camera),W=innerWidth;
+  logoEl.style.left=((a.x+1)/2*W)+'px';logoEl.style.top=((1-a.y)/2*vh)+'px';logoEl.style.width=((b.x-a.x)/2*W)+'px';logoEl.style.height=((a.y-b.y)/2*vh)+'px';logoEl.style.opacity=Math.max(0,1-Math.abs(P-2)*2.6);
+  secs.forEach(function(s,idx){var r=s.getBoundingClientRect(),lp=Math.min(1,Math.max(0,-r.top/(r.height-vh)));var el=fxs[idx];if(!el)return;
+    var op=(idx==0?1:smooth(0,.22,lp))*(idx==secs.length-1?1:1-smooth(.78,1,lp));el.style.opacity=op;el.style.transform='translateY('+((1-op)*30)+'px) scale('+(.96+op*.04)+')';});
+  lines.forEach(function(l){var r=secs[l.sec].getBoundingClientRect(),lp=Math.min(1,Math.max(0,-r.top/(r.height-vh)));var x=(lp-l.a)/(l.b-l.a);
+    if(x<0||x>1){l.el.style.opacity=0;return;}l.el.style.opacity=smooth(0,.25,x)*(1-smooth(.75,1,x));
+    l.el.style.transform='translateX('+(l.dir*(1-2*x)*50)+'px) scale('+(.94+.06*smooth(0,.3,x))+')';});
+  barFill.style.height=(Math.min(1,P/(shapes.length-1))*100)+'%';
+};
+function frame(now){if(lenis)lenis.raf(now);window.__frame(clock.getElapsedTime());requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+})();
+</script>
+<style>.fit{width:100%;display:grid;justify-items:center}</style>
+</body>
+</html>
