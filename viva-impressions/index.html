@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viva Impressions – carte de visite</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--paper:#F6F4F1;--grey:#6B6B6B;--pink:#E5338A;--cyan:#24A9DF;--line:#E3DFD9}.card{--pd:4.7s}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1.05}
+a{color:inherit;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.card{transform-style:preserve-3d;will-change:transform;position:relative}.card.live{transition:transform .08s}.shine{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(circle at var(--x,50%) var(--y,0%),#ffffff35,transparent 45%);mix-blend-mode:overlay}
+
+.film{position:absolute;inset:0;border-radius:inherit;z-index:5;pointer-events:none;
+background:linear-gradient(125deg,#ffffff70,#ffffff18 35%,#ffffff75 55%,#ffffff20 75%),repeating-linear-gradient(0deg,#0000 0 23px,#00000014 23px 24px),repeating-linear-gradient(90deg,#0000 0 23px,#00000014 23px 24px),#e9ecf2cc;
+backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);filter:drop-shadow(-6px 8px 10px #0005);
+clip-path:polygon(0 0,100% 0,100% 0,100% 100%,0 100%);animation:peel 1.3s var(--pd,4.5s) cubic-bezier(.6,0,.3,1) forwards}
+.film i{position:absolute;right:14px;top:12px;font:600 12px Inter,sans-serif;color:#333;opacity:.8;font-style:normal}
+@keyframes peel{60%{clip-path:polygon(0 0,0% 0,100% 100%,100% 100%,0 100%)}100%{clip-path:polygon(0 0,-100% 0,100% 200%,100% 100%,0 100%);visibility:hidden}}
+.skip .film{--pd:.3s}
+</style>
+</head>
+<body>
+
+<style>
+#intro{position:fixed;inset:0;z-index:9;background:var(--ink);display:grid;place-items:center;overflow:hidden;animation:out .7s 3.6s forwards}
+#intro svg{width:min(320px,74vw);overflow:visible}
+.shirt{transform-origin:160px 170px;animation:pop .7s cubic-bezier(.3,1.6,.5,1) both}
+.sub{transform:translateY(260px);animation:rise 1.1s .6s cubic-bezier(.5,0,.2,1) forwards}
+.num{opacity:0;transform:scale(2.4);transform-origin:160px 200px;animation:stamp .45s 1.8s cubic-bezier(.3,1.5,.5,1) forwards}
+.name{opacity:0;animation:fadein .4s 2.1s forwards}
+.spark{animation:spark .9s ease-out both}
+@keyframes pop{from{transform:scale(0) rotate(-14deg)}}
+@keyframes rise{to{transform:translateY(0)}}
+@keyframes stamp{to{opacity:1;transform:none}}
+@keyframes spark{from{transform:translate(160px,180px) scale(0);opacity:1}to{opacity:0}}
+@keyframes fadein{to{opacity:1}}
+@keyframes out{to{opacity:0;visibility:hidden}}
+#intro .brand{position:absolute;bottom:12%;color:#fff;font-size:22px;letter-spacing:.06em;opacity:0;animation:fadein .5s 2.4s forwards}
+#intro .brand span{color:var(--cyan)}
+</style>
+<div id="intro" aria-hidden="true">
+  <svg viewBox="0 0 320 320">
+    <g id="sparks"></g>
+    <g class="shirt">
+      <clipPath id="tee"><path d="M110 40 40 75l22 50 28-12v170h140V113l28 12 22-50-70-35c-6 18-26 28-50 28s-44-10-50-28z"/></clipPath>
+      <path d="M110 40 40 75l22 50 28-12v170h140V113l28 12 22-50-70-35c-6 18-26 28-50 28s-44-10-50-28z" fill="#fff"/>
+      <g clip-path="url(#tee)"><g class="sub">
+        <rect x="30" y="30" width="270" height="260" fill="var(--pink)"/>
+        <path d="M30 170 300 90v80L30 250z" fill="var(--cyan)"/>
+        <path d="M30 250 300 170v30L30 280z" fill="#111"/>
+      </g></g>
+      <g class="num"><text x="160" y="225" text-anchor="middle" font-family="Oswald,Impact" font-weight="700" font-size="96" fill="#fff" stroke="#111" stroke-width="4" paint-order="stroke">10</text></g>
+      <text class="name" x="160" y="125" text-anchor="middle" font-family="Oswald,Impact" font-weight="700" font-size="26" fill="#fff" letter-spacing="2">VOTRE CLUB</text>
+    </g>
+  </svg>
+  <p class="brand">Viva <span>Impressions</span></p>
+</div>
+
+<style>
+.hero{min-height:100svh;display:grid;place-items:center;padding:40px 18px;background:linear-gradient(180deg,var(--ink) 0 40%,var(--paper) 40%)}
+.card{width:min(440px,100%);background:#fff;border-radius:18px;padding:30px 24px;box-shadow:0 30px 70px #11111830;text-align:center;opacity:0;transform:translateY(40px) scale(.92);animation:land .8s 3.8s cubic-bezier(.3,1.4,.5,1) forwards}
+.skip .card{animation-delay:0s}
+@keyframes land{to{opacity:1;transform:none}}
+.stripe{display:flex;height:6px;border-radius:6px;overflow:hidden;margin-bottom:22px}.stripe b{flex:1}
+.card h1{font-size:clamp(36px,10vw,48px)}
+.card h1 span{color:var(--cyan)}
+.card .tag{color:var(--grey);margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.chips span{padding:6px 14px;border-radius:99px;font-weight:600;font-size:14px;border:1px solid var(--line)}
+.btns{display:grid;gap:10px;margin-top:24px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:6px;font-weight:600;font-size:17px;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.wa{background:var(--pink);color:#fff}
+.save{background:var(--ink);color:#fff}
+.btn svg{width:22px;height:22px}
+.numb{margin-top:14px;color:var(--grey);font-size:15px}
+.numb b{color:var(--ink)}
+.hero{position:relative}
+.down{position:absolute;bottom:22px;left:50%;translate:-50% 0;padding:12px 22px;border-radius:99px;background:linear-gradient(90deg,var(--pink),var(--cyan));color:#fff;font:700 18px Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;opacity:0;animation:fadein .6s 6.2s forwards,bob 1.2s 6.2s ease-in-out infinite;box-shadow:0 10px 30px #E5338A55}
+@keyframes bob{50%{transform:translateY(8px)}}
+.skip .down{animation-delay:.6s,.6s}
+</style>
+<section class="hero">
+  <div class="card">
+    <div class="stripe"><b style="background:var(--pink)"></b><b style="background:var(--cyan)"></b><b style="background:var(--ink)"></b></div>
+    <h1>Viva <span>Impressions</span></h1>
+    <p class="tag">Maillots de sport, gourdes et textile personnalisés</p>
+    <div class="chips" id="chips"></div>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/33677563005"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>Écrire sur WhatsApp</a>
+      <a class="btn save" href="#" data-vcf>Enregistrer le contact</a>
+    </div>
+    <p class="numb">WhatsApp <b>06 77 56 30 05</b></p>
+  </div>
+  <a class="down" href="#more">Scrolle pour découvrir ↓</a>
+</section>
+
+<style>
+.sec{max-width:1000px;margin:0 auto;padding:70px 18px}
+.sec h2{font-size:clamp(32px,7vw,50px);text-align:center}
+.sec h2 em{font-style:normal;color:var(--pink)}
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px;margin-top:34px}
+.prod{border-radius:14px;padding:26px 22px;color:#fff;opacity:0;transform:translateY(30px);transition:.6s cubic-bezier(.3,1.4,.5,1)}
+.prod.in{opacity:1;transform:none}
+.prod svg{width:60px;height:60px;margin-bottom:10px}
+.prod h3{font-size:26px}
+.prod p{opacity:.92;margin-top:6px}
+.how{display:grid;gap:12px;margin-top:30px}
+.how div{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.how b{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--cyan);color:#fff;font:700 18px Oswald}
+</style>
+<section class="sec" id="more">
+  <h2>Aux couleurs de <em>votre club</em></h2>
+  <div class="prods" id="prods"></div>
+  <div class="how" id="how"></div>
+</section>
+
+<style>
+.end{background:var(--ink);color:#fff;text-align:center;padding:70px 18px 80px}
+.end h2{font-size:clamp(32px,8vw,54px)}
+.end h2 span{color:var(--cyan)}
+.end p{margin:12px auto 26px;max-width:36ch;opacity:.85}
+.end .btn{max-width:360px;margin:0 auto 12px}
+.end .save{background:#fff;color:var(--ink)}
+</style>
+<section class="end">
+  <h2>Un club, une équipe, <span>un événement ?</span></h2>
+  <p>Envoyez votre idée sur WhatsApp, on prépare le visuel avec vous.</p>
+  <a class="btn wa" href="https://wa.me/33677563005">Écrire sur WhatsApp</a>
+  <a class="btn save" href="#" data-vcf>Enregistrer Viva dans mes contacts</a>
+</section>
+
+<script>
+{const f=document.createElement('div');f.className='film';f.innerHTML='<i>film protecteur</i>';document.querySelector('.card').appendChild(f);}
+{
+document.getElementById('chips').innerHTML=['Maillots','Gourdes','Textile','Logos'].map(c=>`<span>${c}</span>`).join('');
+const ic={
+ tee:'<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M22 8 8 16l6 12 6-3v31h24V25l6 3 6-12-14-8c-2 5-6 7-10 7s-8-2-10-7z"/></svg>',
+ gourde:'<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4"><rect x="24" y="4" width="16" height="8" rx="2"/><path d="M22 12h20l4 10v34a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V22z"/></svg>',
+ star:'<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M32 6l7 16 17 2-13 11 4 17-15-9-15 9 4-17L8 24l17-2z"/></svg>'
+};
+const prods=[['var(--pink)','tee','Maillots de sport','Maillots sublimés au nom, au numéro et aux couleurs de votre club.'],['var(--cyan)','gourde','Gourdes','Gourdes personnalisées pour toute l’équipe ou en cadeau.'],['#111','star','Textile & logos','Vestes, textile et création de logo pour les clubs qui n’en ont pas.']];
+document.getElementById('prods').innerHTML=prods.map(p=>`<div class="prod" style="background:${p[0]}">${ic[p[1]]}<h3>${p[2]}</h3><p>${p[3]}</p></div>`).join('');
+document.getElementById('how').innerHTML=['Vous envoyez votre idée sur WhatsApp','On prépare le visuel avec vous','On personnalise, vous portez les couleurs'].map((h,i)=>`<div><b>${i+1}</b><span>${h}</span></div>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.prod').forEach((p,i)=>{p.style.transitionDelay=i*110+'ms';io.observe(p)});
+const cols=['#E5338A','#24A9DF','#fff'];
+document.getElementById('sparks').innerHTML=Array.from({length:16},(_,i)=>{const a=i/16*6.28,r=130+(i%3)*22;return `<circle class="spark" cx="${160+Math.cos(a)*r}" cy="${180+Math.sin(a)*r}" r="${5+(i%4)*3}" fill="${cols[i%3]}" style="animation-delay:${1.75+i*.02}s"/>`}).join('');
+const vcf=['BEGIN:VCARD','VERSION:3.0','N:;Viva Impressions;;;','FN:Viva Impressions','ORG:Viva Impressions','NOTE:Maillots de sport, gourdes et textile personnalisés','TEL;TYPE=CELL:+33677563005','END:VCARD'].join('\r\n');
+const url='Viva-Impressions.vcf';
+document.querySelectorAll('[data-vcf]').forEach(a=>{a.href=url;a.download='Viva-Impressions.vcf'});
+const card=document.querySelector('.card');const sh=document.createElement('div');sh.className='shine';card.appendChild(sh);
+let ready=false;setTimeout(()=>ready=true,4700);
+document.getElementById('intro').addEventListener('click',e=>{e.currentTarget.style.display='none';document.body.classList.add('skip');ready=true});
+const move=(x,y)=>{if(!ready)return;const r=card.getBoundingClientRect();const px=(x-r.left)/r.width,py=(y-r.top)/r.height;card.style.animation='none';card.style.opacity=1;card.classList.add('live');card.style.transform=`perspective(800px) rotateY(${(px-.5)*18}deg) rotateX(${(.5-py)*18}deg)`;card.style.setProperty('--x',px*100+'%');card.style.setProperty('--y',py*100+'%')};
+card.addEventListener('pointermove',e=>move(e.clientX,e.clientY));
+card.addEventListener('pointerleave',()=>{card.style.transform='perspective(800px)'});
+window.addEventListener('deviceorientation',e=>{if(!ready||e.gamma==null)return;const r=card.getBoundingClientRect();move(r.left+r.width*(.5+Math.max(-30,Math.min(30,e.gamma))/60),r.top+r.height*(.5+Math.max(-30,Math.min(30,(e.beta||45)-45))/60))});
+}
+</script>
+</body>
+</html>

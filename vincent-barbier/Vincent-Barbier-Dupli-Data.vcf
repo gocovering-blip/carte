@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Barbier;Vincent;;;
+FN:Vincent Barbier
+ORG:Dupli Data
+TITLE:Commercial
+TEL;TYPE=CELL:+33630886050
+TEL;TYPE=WORK:+33328505980
+EMAIL;TYPE=WORK:barbier.vincent@dupli-data.fr
+ADR;TYPE=WORK:;;1 allée des Vendanges;Croissy-Beaubourg;;77183;France
+URL:https://www.dupli-data.fr/
+END:VCARD
