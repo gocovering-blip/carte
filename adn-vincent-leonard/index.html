@@ -123,12 +123,15 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
 .groups{margin-top:28px;border-top:1px solid var(--line)}
 .g{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
 .g i{width:12px;height:12px;border-radius:50%;background:var(--brand);flex:none;box-shadow:0 0 0 6px rgba(164,74,196,.25)}
+.g>div{flex:1}
+.ins{flex:none;padding:10px 18px;border-radius:999px;background:var(--brand);color:#fff;font-weight:600;font-size:15px;text-decoration:none}
 .g h3{font-size:22px;font-weight:600;line-height:1.2}
 .g small{display:block;color:var(--muted);font-size:15px}
 </style>
 <section class="sc" id="groupes" data-n="Groupes">
   <p class="k rv">Trois groupes, un seul réseau</p>
   <h2 class="rv">Choisissez le groupe près de chez vous.</h2>
+  <p class="lead rv">Inscrivez-vous en invité en un clic.</p>
   <div class="groups rv" id="groups"></div>
 </section>
 
@@ -169,9 +172,9 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
 {
 const VINCENT={tel:"0789617078",nom:"Vincent Léonard"};
 const trades=["Électricien","Expert-comptable","Agent immobilier","Plombier chauffagiste","Avocat","Photographe","Paysagiste","Courtier en assurances","Développeur web"];
-const groups=[["ADN Energy","Eaubonne"],["ADN Palace","Auvers-sur-Oise"],["ADN Warluis","Warluis"]];
+const groups=[["ADN Energy","Eaubonne","https://forms.gle/yVmqqcR6R9MsYf8W8"],["ADN Palace","Auvers-sur-Oise","https://forms.gle/NTdKaRYN3KpeuEVn8"],["ADN Warluis","Warluis",""]];
 document.getElementById('trades').innerHTML=trades.map(t=>`<span>${t}</span>`).join('');
-document.getElementById('groups').innerHTML=groups.map(([n,v])=>`<div class="g"><i></i><div><h3>${n}</h3><small>${v}</small></div></div>`).join('');
+document.getElementById('groups').innerHTML=groups.map(([n,v,u])=>`<div class="g"><i></i><div><h3>${n}</h3><small>${v}</small></div>${u?`<a class="ins" href="${u}" target="_blank" rel="noopener">S'inscrire</a>`:''}</div>`).join('');
 
 const t=VINCENT.tel.replace(/\D/g,''), intl=t?'33'+t.replace(/^0/,''):'';
 const pretty=t?t.replace(/(\d{2})(?=\d)/g,'$1 '):'Numéro à compléter';
