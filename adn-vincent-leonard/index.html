@@ -6,12 +6,12 @@
 <title>Carte ADN – Vincent Léonard</title>
 <meta name="claude:search" content="Carte de visite connectée qui présente le réseau d'affaires ADN, à ouvrir sur téléphone. On fait défiler pour découvrir le réseau étape par étape, accueilli par une animatrice IA qui fait coucou, puis on contacte la personne qui l'a partagée. Fond violet nuit, logo ADN, style story mobile.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
 <style>
-:root{--bg:#171321;--fg:#F4F0FF;--muted:#A79CBC;--soft:#2C243B;--line:rgba(244,240,255,.10);--brand:#7657C8;--accent:#00A6A6;color-scheme:dark}
+:root{--bg:#061441;--fg:#FFFFFF;--muted:#B4B9D6;--soft:#13235C;--line:rgba(255,255,255,.12);--brand:#A44AC4;--accent:#D3A6F2;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg);scroll-snap-type:y proximity;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Libre Franklin",ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Poppins",ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.02em;text-wrap:balance}
 .sc{min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:72px max(24px,env(safe-area-inset-left)) 72px;max-width:560px;margin:0 auto;position:relative}
 .sc+.sc{border-top:1px solid var(--line)}
@@ -33,7 +33,7 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
 .dots{position:fixed;right:max(10px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:5}
 .dots a{width:8px;height:8px;border-radius:50%;background:rgba(244,240,255,.25);transition:background .3s,height .3s}
 .dots a.on{background:var(--brand);height:22px;border-radius:6px}
-.top{position:fixed;left:0;right:0;top:0;z-index:4;display:flex;justify-content:center;padding:calc(14px + env(safe-area-inset-top)) 0 14px;background:linear-gradient(var(--bg),rgba(23,19,33,0));pointer-events:none}
+.top{position:fixed;left:0;right:0;top:0;z-index:4;display:flex;justify-content:center;padding:calc(14px + env(safe-area-inset-top)) 0 14px;background:linear-gradient(var(--bg),rgba(6,20,65,0));pointer-events:none}
 .top img{height:26px;opacity:0;transition:opacity .4s}
 .top.show img{opacity:1}
 </style>
@@ -47,10 +47,12 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
 .stage::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,19,33,0) 55%,var(--bg) 98%)}
 .stage .lg{position:absolute;top:calc(18px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);height:40px;z-index:2;filter:drop-shadow(0 4px 14px rgba(0,0,0,.5))}
 @keyframes breathe{50%{transform:scale(1.04)}}
-.bubble{position:relative;z-index:2;margin:-58px auto 0;width:max-content;max-width:calc(100% - 48px);background:var(--fg);color:var(--bg);font-weight:600;padding:12px 18px;border-radius:20px 20px 20px 6px;box-shadow:0 10px 30px rgba(118,87,200,.35);animation:pop .6s .5s both cubic-bezier(.3,1.5,.5,1)}
+.bubble{position:relative;z-index:2;margin:-58px auto 0;width:max-content;max-width:calc(100% - 48px);background:var(--fg);color:var(--bg);font-weight:600;padding:12px 18px;border-radius:20px 20px 20px 6px;box-shadow:0 10px 30px rgba(164,74,196,.45);animation:pop .6s .5s both cubic-bezier(.3,1.5,.5,1)}
 .bubble i{display:inline-block;font-style:normal;animation:wave 1.6s 1.1s ease-in-out 2;transform-origin:70% 80%}
 @keyframes pop{from{opacity:0;transform:scale(.6) translateY(10px)}}
 @keyframes wave{20%,60%{transform:rotate(18deg)}40%,80%{transform:rotate(-10deg)}}
+.hero .txt .full{width:min(260px,70%);display:block;margin:0 auto 22px}
+.tag{font-style:italic;font-weight:300;color:var(--accent);margin-top:6px!important;font-size:15px!important}
 .hero .txt{padding:28px 24px 0;max-width:560px;margin:0 auto;text-align:center}
 .hero h1{font-size:clamp(34px,9vw,52px);font-weight:800;line-height:1.02}
 .hero .txt p{color:var(--muted);margin-top:14px;font-size:17px}
@@ -61,18 +63,21 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
 </style>
 <section class="sc hero in" id="accueil" data-n="Accueil">
   <div class="stage">
-    <img class="lg" src="adn-logo.png" alt="ADN">
+    
     <video src="aidenia.mp4" poster="poster.jpg" autoplay muted loop playsinline aria-label="Aidénia, l'animatrice d'ADN, fait coucou"></video>
   </div>
   <div class="bubble">Coucou <i>👋</i> moi c'est Aidénia !</div>
   <div class="txt">
+    <img class="full" src="logo-adn-full.png" alt="ADN – Affaires. Développement. Networking.">
     <h1>Vincent vous présente ADN</h1>
     <p>Le réseau d'affaires où les entrepreneurs se passent des clients.</p>
+    <p class="tag">Affaires. Confiance. Excellence.</p>
     <a class="hint" href="#quoi"><span></span>Faites défiler</a>
   </div>
 </section>
 
 <section class="sc" id="quoi" data-n="ADN">
+  <img class="coin rv" src="coin.png" alt="">
   <p class="k rv">ADN, c'est quoi ?</p>
   <h2 class="rv">Vos recommandations, transformées en affaires.</h2>
   <p class="lead rv">ADN — Affaires Développement Networking — réunit des entrepreneurs qui se recommandent entre eux, réunion après réunion.</p>
@@ -81,6 +86,9 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
 
 <style>
 .steps{margin-top:32px;display:grid;gap:14px}
+.coin{width:min(220px,58%);margin:0 auto 34px;display:block;filter:drop-shadow(0 18px 40px rgba(164,74,196,.45))}
+.in .coin{animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotateY(360deg)}}
 .st{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:18px;border-radius:18px;background:var(--soft)}
 .st b{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--brand);font-size:18px}
 .st small{color:var(--accent);font-weight:600;font-size:13px}
@@ -100,7 +108,7 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
 <style>
 .trades{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .trades span{font-size:15px;padding:9px 16px;border-radius:999px;background:var(--soft);color:rgba(244,240,255,.9)}
-.trades span:nth-child(3n+1){background:rgba(118,87,200,.28)}
+.trades span:nth-child(3n+1){background:rgba(164,74,196,.35)}
 .note{font-size:13px;color:var(--muted);margin-top:16px}
 </style>
 <section class="sc" id="place" data-n="Votre place">
@@ -114,7 +122,7 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
 <style>
 .groups{margin-top:28px;border-top:1px solid var(--line)}
 .g{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
-.g i{width:12px;height:12px;border-radius:50%;background:var(--accent);flex:none;box-shadow:0 0 0 6px rgba(0,166,166,.15)}
+.g i{width:12px;height:12px;border-radius:50%;background:var(--brand);flex:none;box-shadow:0 0 0 6px rgba(164,74,196,.25)}
 .g h3{font-size:22px;font-weight:600;line-height:1.2}
 .g small{display:block;color:var(--muted);font-size:15px}
 </style>
@@ -125,8 +133,8 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
 </section>
 
 <style>
-.card{margin-top:28px;padding:26px 22px;border-radius:24px;background:linear-gradient(160deg,#2E2342,#1C1729);border:1px solid var(--line);text-align:center}
-.av{width:84px;height:84px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-size:30px;font-weight:800;background:var(--brand);box-shadow:0 0 0 6px rgba(118,87,200,.2)}
+.card{margin-top:28px;padding:26px 22px;border-radius:24px;background:linear-gradient(160deg,#3a1a6e,#0d1c55);border:1px solid var(--line);text-align:center}
+.av{width:84px;height:84px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-size:30px;font-weight:800;background:var(--brand);box-shadow:0 0 0 6px rgba(164,74,196,.25)}
 .card h3{font-size:24px;font-weight:800}
 .card .role{color:var(--muted);font-size:15px}
 .card .num{margin-top:10px;font-weight:600;font-size:17px}
@@ -134,7 +142,7 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
 .acts .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .ok{font-size:13px;color:var(--accent);margin-top:10px;min-height:20px}
 .foot{margin-top:28px;display:flex;justify-content:center}
-.foot img{height:24px;opacity:.8}
+.foot img{height:56px}
 </style>
 <section class="sc" id="contact" data-n="Contact">
   <p class="k rv">On se voit à la prochaine réunion ?</p>
@@ -154,7 +162,7 @@ h2{font-size:clamp(30px,8vw,40px);font-weight:800;line-height:1.05}
     </div>
     <p class="ok" id="ok" aria-live="polite"></p>
   </div>
-  <div class="foot rv"><img src="adn-logo.png" alt="ADN"></div>
+  <div class="foot rv"><img src="coin.png" alt="ADN"></div>
 </section>
 
 <script>
