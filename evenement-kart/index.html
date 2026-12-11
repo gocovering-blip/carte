@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Événement Kart — Benoît Muenier</title>
+<meta property="og:title" content="Événement Kart — Benoît Muenier">
+<meta property="og:description" content="Animations karting et voitures télécommandées pour vos événements.">
+<meta property="og:image" content="https://gocovering-blip.github.io/carte/evenement-kart/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,800;1,900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#141519;--bg2:#1c1d22;--ink:#f4f4f2;--mute:#a7a9b0;--red:#e3170a;--wa:#25d366}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:900;font-style:italic;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,7vw,46px)}
+a{color:inherit}
+section{padding:72px 20px;max-width:640px;margin:auto}
+.flag{height:18px;background:repeating-conic-gradient(#f4f4f2 0 25%,#141519 0 50%) 0 0/18px 18px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#start{position:fixed;inset:0;z-index:9;background:#0b0b0d;display:grid;place-items:center;transition:opacity .6s}
+#start.out{opacity:0;pointer-events:none}
+.lights{display:flex;gap:12px}
+.lights i{width:clamp(38px,12vw,58px);aspect-ratio:1;border-radius:50%;background:#2a2b30;box-shadow:inset 0 -4px 0 #0005}
+.lights i.on{background:var(--red);box-shadow:0 0 28px var(--red)}
+#start p{margin:22px 0 0;text-align:center;color:var(--mute);font-weight:600}
+</style>
+<div id="start" aria-hidden="true"><div><div class="lights"><i></i><i></i><i></i><i></i><i></i></div><p>Prêts ?</p></div></div>
+
+<style>
+.hero{min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:24px 20px 24px;max-width:640px;margin:auto;position:relative;isolation:isolate}
+.hero .ph{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:60% 30%;transform:scale(1.08);transition:transform 6s ease-out}
+.go .ph img{transform:scale(1)}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#141519cc 0%,#14151900 22%,#14151900 40%,#141519e6 68%,#141519 100%)}
+.brand img{width:min(280px,72vw);height:auto;display:block}
+
+.hero h1{font-size:clamp(36px,10vw,54px)}
+.hero h1 span{color:var(--red)}
+.hero .sub{color:var(--mute);margin:12px 0 22px;font-size:17px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.call{background:var(--red);color:#fff}.wa{background:var(--wa);color:#08260f}
+.down{text-align:center;color:var(--mute);font-size:14px;margin-top:18px;animation:bob 1.6s infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+</style>
+<header class="hero">
+  <div class="ph"><img src="hero.webp" alt="Pilotes en Crazy Cart lors d’un événement"></div>
+  <div class="brand"><img src="logo.png" alt="Événement Kart"></div>
+  <div></div>
+  <div>
+    <h1>Animations karting et voitures télécommandées <span>pour vos événements.</span></h1>
+    <p class="sub">On amène la piste, les karts et l'ambiance. Vous, vous profitez.</p>
+    <div class="duo">
+      <a class="btn call" href="tel:+33643507996">Appeler</a>
+      <a class="btn wa" href="https://wa.me/33643507996">WhatsApp</a>
+    </div>
+    <div class="down">Faites défiler ↓</div>
+  </div>
+</header>
+<div class="flag"></div>
+
+<style>
+.list{display:grid;gap:16px;margin-top:28px}
+.card{background:var(--bg2);border-radius:22px;padding:22px;position:relative;overflow:hidden}
+.card h3{margin:0 0 6px;font-size:22px;font-weight:900;font-style:italic}
+.card p{margin:0;color:var(--mute)}
+.age{display:inline-block;margin-top:14px;background:var(--red);color:#fff;font-weight:800;border-radius:999px;padding:4px 12px;font-size:14px}
+.card{padding:0}.card img{width:100%;aspect-ratio:45/28;object-fit:cover;display:block}.card .t{padding:18px 20px 22px}
+</style>
+<section>
+  <h2 class="rv">Trois animations, un seul numéro.</h2>
+  <div class="list">
+    <article class="card rv">
+      <img src="crazy.webp" alt="Équipe autour des Crazy Carts" loading="lazy">
+      <div class="t">
+      <h3>Crazy Cart</h3>
+      <p>Du karting de drift électrique. Ça glisse, ça tourne, ça rigole.</p>
+      <span class="age">Dès 3 ans</span>
+    </div>
+    </article>
+    <article class="card rv">
+      <img src="monster.webp" alt="Course de Monster Trucks télécommandés" loading="lazy">
+      <div class="t">
+      <h3>Monster Truck Event</h3>
+      <p>Des courses de Monster Trucks télécommandés, chronométrées.</p>
+      <span class="age">Dès 8 ans</span>
+    </div>
+    </article>
+    <article class="card rv">
+      <img src="crawler.webp" alt="Crawler sur une rampe en bois" loading="lazy">
+      <div class="t">
+      <h3>American Crawler Experience</h3>
+      <p>Un parcours de crawlers dans un décor façon Nevada.</p>
+      <span class="age">Dès 6 ans</span>
+    </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.zone{background:var(--red);color:#fff}
+.zone section{padding-block:64px}
+.zone ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.zone li{background:#0002;border-radius:16px;padding:16px 18px;font-weight:800;font-size:19px}
+.zone li small{display:block;font-weight:400;font-size:15px;opacity:.85}
+</style>
+<div class="zone">
+  <section>
+    <h2 class="rv">On se déplace chez vous.</h2>
+    <ul>
+      <li class="rv">Île-de-France</li>
+      <li class="rv">Hauts-de-France</li>
+      <li class="rv">Et au-delà<small>Sur demande, on en parle.</small></li>
+    </ul>
+  </section>
+</div>
+<div class="flag"></div>
+
+<style>
+.boss{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-top:24px}
+.ini{width:84px;aspect-ratio:1;border-radius:50%;background:var(--bg2);display:grid;place-items:center;font-weight:900;font-style:italic;font-size:30px;color:var(--red);border:3px solid var(--red)}
+.boss b{font-size:22px;display:block}.boss span{color:var(--mute)}
+</style>
+<section>
+  <h2 class="rv">Votre contact.</h2>
+  <div class="boss rv">
+    <div class="ini">BM</div>
+    <div><b>Benoît Muenier</b><span>Dirigeant d'Événement Kart</span></div>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;gap:10px;margin-top:26px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--bg2);border-radius:16px;padding:14px 18px;text-decoration:none;min-height:56px}
+.row span{color:var(--mute);font-size:14px}.row b{font-weight:800;overflow-wrap:anywhere;text-align:end}
+.soc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.soc a{flex:1 1 30%;text-align:center;background:var(--bg2);border-radius:999px;padding:12px 8px;text-decoration:none;font-weight:600;font-size:15px}
+.save{background:var(--ink);color:var(--bg);width:100%;margin-top:26px;font-size:18px;min-height:58px}
+#msg{text-align:center;color:var(--mute);font-size:14px;min-height:20px;margin-top:10px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:30px 20px 40px}
+</style>
+<section>
+  <h2 class="rv">On fait la course ?</h2>
+  <div class="contact rv">
+    <a class="row" href="tel:+33643507996"><span>Téléphone</span><b>06 43 50 79 96</b></a>
+    <a class="row" href="https://wa.me/33643507996"><span>WhatsApp</span><b>06 43 50 79 96</b></a>
+    <a class="row" href="mailto:contact@evenementkart.com"><span>Mail</span><b>contact@evenementkart.com</b></a>
+    <a class="row" href="https://evenementkart.com"><span>Site</span><b>evenementkart.com</b></a>
+  </div>
+  <div class="soc rv">
+    <a href="https://www.instagram.com/evenementkart/">Instagram</a>
+    <a href="https://www.facebook.com/evenementkart/">Facebook</a>
+    <a href="https://www.tiktok.com/@evenementkart">TikTok</a>
+    <a href="https://www.youtube.com/channel/UC4Lq4_LND7xZ3ESYqRY8I5w">YouTube</a>
+    <a href="https://www.linkedin.com/in/benoit-muenier-4a52a31a0">LinkedIn</a>
+  </div>
+  <a class="btn save" id="save" href="Benoit-Muenier-Evenement-Kart.vcf" download>Enregistrer le contact</a>
+  <div id="msg" aria-live="polite"></div>
+</section>
+<div class="flag"></div>
+<footer>Événement Kart · Animations karting et voitures télécommandées</footer>
+
+<script>
+{
+  const st=document.getElementById('start'),L=[...st.querySelectorAll('i')];
+  const hero=document.querySelector('.hero');
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const go=()=>{st.classList.add('out');hero.classList.add('go')};
+  if(reduce){go()}else{
+    L.forEach((l,i)=>setTimeout(()=>l.classList.add('on'),250+i*330));
+    setTimeout(()=>{L.forEach(l=>l.classList.remove('on'));st.querySelector('p').textContent='Partez !';},250+5*330+400);
+    setTimeout(go,250+5*330+900);
+  }
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
