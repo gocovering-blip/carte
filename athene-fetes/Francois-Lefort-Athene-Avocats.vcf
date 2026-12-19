@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Lefort;François;;;
+FN:François Lefort
+ORG:Athéné Avocats
+TITLE:Avocat associé
+TEL;TYPE=WORK,VOICE:+33980618625
+EMAIL;TYPE=WORK:francois.lefort@atheneavocats.com
+ADR;TYPE=WORK:;;262 boulevard Saint-Germain;Paris;;75007;France
+URL:https://www.atheneavocats.com/fr
+END:VCARD
