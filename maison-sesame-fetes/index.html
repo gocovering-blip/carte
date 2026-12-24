@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Belles fêtes, Maison Sésame</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sam et Maison SÉSAME vous souhaitent de belles fêtes et une bonne année 2027.">
+<meta property="og:title" content="Belles fêtes · Maison SÉSAME">
+<meta property="og:description" content="Une porte à ouvrir, et quatre autres derrière. Faites défiler.">
+<meta property="og:image" content="https://gocovering-blip.github.io/carte/maison-sesame-fetes/apercu.jpg">
+<meta name="theme-color" content="#141d45">
+<style>
+@font-face{font-family:Cinzel;font-weight:700;src:url(cinzel.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Outfit;font-weight:100 900;src:url(outfit.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--navy:#263676;--night:#141d45;--teal:#51afa7;--deep:#18736f;--ink:#222f38;--warm:#ffd98a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:#fff;font:18px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(33px,8.6vw,54px)}h3{font-weight:600;margin:0}p{margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.in{max-width:680px;margin:auto;padding:92px 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.door{height:380svh;position:relative;--k:.2;--t:1;--o:0;--g:0;--x:0}
+.pin{position:sticky;top:0;height:100svh;overflow:hidden;background:#fff3d6;container-type:size}
+.stage{position:absolute;inset:0;perspective:1500px}
+.room{position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,#fff8e6,#ffe3a6 45%,#f0b04f);color:var(--ink);display:grid;place-content:center;justify-items:center;text-align:center;padding:24px}
+.room>*{position:relative;opacity:var(--x);transform:translateY(calc((1 - var(--x))*34px))}
+.room h2{color:var(--navy);max-width:12ch}.room p{margin-top:18px;font-size:20px;max-width:29ch}
+.leaf{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;background:var(--navy);backface-visibility:hidden;box-shadow:inset 0 0 120px #0b1130}
+.leaf::before{content:"";position:absolute;inset:4cqh 5cqw;border:2px solid #ffffff2e;box-shadow:inset 0 0 0 9px var(--navy),inset 0 0 0 10px #ffffff1f}
+.l{left:0;transform-origin:0 50%;transform:rotateY(calc(var(--o)*98deg))}
+.r{right:0;transform-origin:100% 50%;transform:rotateY(calc(var(--o)*-98deg))}
+.l::before{border-right:0;right:0}.r::before{border-left:0;left:0}
+.face{position:absolute;top:0;width:100cqw;height:100%}.l .face{left:0}.r .face{right:0}
+.lg{position:absolute;left:50%;top:calc(50% - 10cqh);width:min(62cqw,44cqh);aspect-ratio:751/611;transform:translate(-50%,-50%)}
+.lg img{position:absolute;inset:0;width:100%;height:100%}
+.lg .key{transform-origin:50% 68%;transform:translateX(calc((var(--k) - 1)*40%)) scaleY(var(--t))}
+.seam{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;box-shadow:0 0 50px 16px var(--warm);opacity:var(--g)}
+.gu{position:absolute;left:0;top:0;width:100%;height:20cqh;overflow:visible;opacity:calc(1 - var(--o)*2)}
+.gu path{fill:none;stroke:#0b1130;stroke-width:2.5}
+.gu circle{animation:cl 2.4s infinite alternate ease-in-out}.gu circle:nth-of-type(3n){animation-delay:-.8s}.gu circle:nth-of-type(3n+1){animation-delay:-1.6s}
+@keyframes cl{from{opacity:.35}to{opacity:1}}
+#snow{position:absolute;inset:0;width:100%;height:100%;opacity:calc(1 - var(--o)*1.3);pointer-events:none}
+.ti{position:absolute;left:0;right:0;top:68cqh;text-align:center;padding:0 34px;opacity:calc(1 - var(--g)*1.6)}
+.ti h1{font-size:clamp(39px,11.4cqw,72px)}.ti p{font-size:19px;margin-top:8px}
+.cue{position:absolute;left:0;right:0;bottom:max(6.5cqh,32px);text-align:center;font-size:16px;opacity:calc(1 - var(--g)*2)}
+.cue i{display:block;width:2px;height:24px;background:var(--warm);margin:8px auto 0;transform-origin:top;animation:cue 1.8s infinite}
+@keyframes cue{0%{transform:scaleY(0)}60%,100%{transform:none}}
+@media(max-height:560px){.cue{display:none}}
+</style>
+<section class="door" id="door"><div class="pin"><div class="stage">
+  <div class="room"><h2>Entrez, il fait bon ici.</h2><p>Merci de m’avoir confié vos portes, vos serrures et vos petites urgences en&nbsp;2026.</p></div>
+  <div class="leaf l"><div class="face"><div class="lg"><img src="maison.png" alt=""><img class="key" src="cle.png" alt=""></div></div></div>
+  <div class="leaf r"><div class="face"><div class="lg"><img src="maison.png" alt="Logo Maison Sésame, une maison et une clé"><img class="key" src="cle.png" alt=""></div></div></div>
+  <div class="seam"></div>
+  <svg class="gu" id="gu" aria-hidden="true"></svg>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="ti"><h1>Belles fêtes&nbsp;!</h1><p>Un petit mot de Sam, Maison SÉSAME</p></div>
+  <div class="cue">Faites défiler pour tourner la clé<i></i></div>
+</div></div></section>
+
+<style>
+.qu{background:var(--night)}.qu .in{padding-bottom:84px;text-align:center}
+.qu .in p{margin-top:14px;font-size:19px}
+.po{display:grid;grid-template-columns:1fr;max-width:620px;margin:auto;padding:0 24px 120px;gap:64px}
+.d{position:relative;height:min(62svh,460px);perspective:3200px;--o:0}
+.d .bk{position:absolute;inset:0;background:var(--c);color:var(--i,#fff);display:grid;align-content:center;padding:26px 26px 26px 32%}
+.d h3{font-size:clamp(36px,10vw,58px);line-height:1.02}.d p{margin-top:12px;font-size:19px;opacity:calc(var(--o)*1.6 - .6)}
+.d .fr{position:absolute;inset:0;background:var(--navy);transform-origin:0 50%;transform:rotateY(calc(var(--o)*-76deg));backface-visibility:hidden;box-shadow:inset 0 0 0 2px #ffffff26,inset 0 0 0 16px var(--navy),inset 0 0 0 18px #ffffff26}
+.d .fr img{position:absolute;right:26px;top:50%;width:120px;margin-top:-20px;transform:rotate(calc(var(--o)*-90deg))}
+.d .fr b{position:absolute;left:44px;top:34px;font-size:92px;line-height:1;font-weight:600;color:#ffffff3d}
+</style>
+<section class="qu">
+  <div class="in"><h2>Quatre portes à ouvrir en 2027</h2><p>Derrière chacune, un vœu pour vous.</p></div>
+  <div class="po" id="po">
+    <div class="d" style="--c:#51afa7;--i:#141d45"><div class="bk"><h3>Du calme</h3><p>et des journées sans mauvaise surprise.</p></div><div class="fr"><b>1</b><img src="cle-seule.png" alt=""></div></div>
+    <div class="d" style="--c:#ffd98a;--i:#141d45"><div class="bk"><h3>Du temps</h3><p>pour ceux que vous aimez.</p></div><div class="fr"><b>2</b><img src="cle-seule.png" alt=""></div></div>
+    <div class="d" style="--c:#18736f"><div class="bk"><h3>De beaux projets</h3><p>et les bonnes portes qui s’ouvrent.</p></div><div class="fr"><b>3</b><img src="cle-seule.png" alt=""></div></div>
+    <div class="d" style="--c:#fff;--i:#263676"><div class="bk"><h3>La santé</h3><p>la seule serrure que je ne sais pas réparer.</p></div><div class="fr"><b>4</b><img src="cle-seule.png" alt=""></div></div>
+  </div>
+</section>
+
+<style>
+.ny{position:relative;min-height:100svh;display:grid;place-items:center;align-content:center;text-align:center;padding:40px 20px;background:linear-gradient(var(--night),var(--navy));overflow:hidden}
+.ny canvas{position:absolute;inset:0;width:100%;height:100%}.ny h2,.ny p{position:relative}
+.ny h2{font-size:clamp(38px,10vw,68px)}.ny h2 b{display:block;font-family:Outfit,sans-serif;font-weight:600;font-size:clamp(130px,41vw,280px);line-height:.95;color:var(--warm)}
+.ny p{font-size:20px;max-width:30ch;margin-top:20px}
+</style>
+<section class="ny"><canvas id="feu" aria-hidden="true"></canvas><h2>Bonne année<b>2027</b></h2><p>On se retrouve en janvier. D’ici là, fermez bien derrière vous et profitez.</p></section>
+
+<style>
+.fin{background:var(--navy);text-align:center}
+.fin .logo{position:relative;width:170px;aspect-ratio:751/611;margin:0 auto 26px}.fin .logo img{position:absolute;inset:0;width:100%}
+.fin .l{display:grid;margin:30px 0;text-align:start}
+.fin .l a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:16px 0;border-bottom:1px solid #ffffff59;text-decoration:none}
+.fin .l b{font-weight:600;overflow-wrap:anywhere}
+.save{display:grid;place-items:center;min-height:64px;background:var(--warm);color:var(--night);font-weight:600;font-size:20px;text-decoration:none}
+</style>
+<section class="fin"><div class="in">
+  <div class="logo"><img src="maison.png" alt=""><img src="cle.png" alt=""></div>
+  <h2>Sam Jaouadi</h2><p>Serrurière et coffretière, Maison SÉSAME</p>
+  <div class="l">
+    <a href="tel:+33664746927"><span>Téléphone</span><b>06 64 74 69 27</b></a>
+    <a href="mailto:contact@maisonsesame.com"><span>Mail</span><b>contact@maisonsesame.com</b></a>
+    <a href="https://maisonsesame.com"><span>Site</span><b>maisonsesame.com</b></a>
+  </div>
+  <a class="save" href="Sam-Jaouadi-Maison-Sesame.vcf" download>Enregistrer mon contact</a>
+</div></section>
+
+<script>
+{
+  const $=i=>document.getElementById(i),c=x=>Math.max(0,Math.min(1,x)),e=x=>x<.5?4*x*x*x:1-(-2*x+2)**3/2;
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,door=$('door'),D=[...$('po').children];
+  // guirlande
+  const gar=()=>{const g=$('gu'),w=g.clientWidth,h=g.clientHeight,n=Math.max(2,Math.round(w/210)),K=['#ffd98a','#51afa7','#fff','#ff9d7a'];let d='M0 '+h*.12,b='',z=0;
+    for(let i=0;i<n;i++){const a=i*w/n,s=w/n;d+=`Q${a+s/2} ${h*1.25} ${a+s} ${h*.12}`;
+      for(let j=1;j<6;j++){const t=j/6,y=(1-t)**2*h*.12+2*t*(1-t)*h*1.25+t*t*h*.12;const k=K[z++%4];b+=`<circle cx="${a+s*t}" cy="${y+9}" r="7" fill="${k}" style="filter:drop-shadow(0 0 7px ${k})"/>`}}
+    g.innerHTML=`<path d="${d}"/>`+b};
+  gar();
+  let q=0;
+  const draw=()=>{q=0;
+    const r=door.getBoundingClientRect(),p=c(-r.top/(r.height-innerHeight)),s=door.style;
+    s.setProperty('--k',.2+.8*e(c(p/.26)));
+    s.setProperty('--t',Math.cos(Math.PI*2*e(c((p-.28)/.2))));
+    s.setProperty('--g',c((p-.42)/.08));
+    const o=e(c((p-.5)/.34));s.setProperty('--o',o);
+    door.querySelector('.seam').style.display=o>.02?'none':'';
+    s.setProperty('--x',c((p-.7)/.14));
+    D.forEach(d=>{const b=d.getBoundingClientRect();d.style.setProperty('--o',e(c((innerHeight*.86-b.top-b.height*.35)/(innerHeight*.42))))});
+  };
+  const ask=()=>{q=q||requestAnimationFrame(draw)};
+  addEventListener('scroll',ask,{passive:true});addEventListener('resize',()=>{gar();ask()});draw();
+
+  const fit=k=>{const d=Math.min(devicePixelRatio||1,2),w=k.clientWidth,h=k.clientHeight;k.width=w*d;k.height=h*d;const x=k.getContext('2d');x.scale(d,d);return[x,w,h]};
+  const live=(el,step)=>{let on=false,r=0;const f=n=>{if(!on)return;step(n);r=requestAnimationFrame(f)};
+    new IntersectionObserver(s=>{const v=s[0].isIntersecting;if(v&&!on){on=true;r=requestAnimationFrame(f)}else if(!v){on=false;cancelAnimationFrame(r)}}).observe(el)};
+  {const k=$('snow');let[x,w,h]=fit(k);
+   const F=Array.from({length:80},()=>({x:Math.random(),y:Math.random(),r:1+Math.random()*3,v:.0006+Math.random()*.0014,p:Math.random()*6}));
+   const s=n=>{x.clearRect(0,0,w,h);x.fillStyle='#fff';for(const f of F){if(!calm)f.y=(f.y+f.v)%1.03;x.globalAlpha=.3+f.r/8;x.beginPath();x.arc(f.x*w+Math.sin(n/1400+f.p)*12,f.y*h,f.r,0,7);x.fill()}};
+   addEventListener('resize',()=>{if(k.clientWidth!==w){[x,w,h]=fit(k);s(0)}});calm?s(0):live(k,s)}
+  {const k=$('feu');let[x,w,h]=fit(k),P=[],next=0;const K=['#ffd98a','#51afa7','#ffffff','#ff9d7a'];
+   const boom=()=>{const X=w*(.12+Math.random()*.76),Y=h*(.08+Math.random()*.3),z=K[Math.random()*4|0],s=Math.min(w,700)/135;for(let i=0;i<44;i++){const a=i/44*6.283,v=s*(.6+Math.random()*.5);P.push({x:X,y:Y,a:Math.cos(a)*v,b:Math.sin(a)*v,l:1,z})}};
+   const s=n=>{if(n>next){boom();next=n+650+Math.random()*500}x.clearRect(0,0,w,h);P=P.filter(p=>(p.l-=.013)>0);
+     for(const p of P){p.x+=p.a;p.y+=p.b;p.a*=.982;p.b=p.b*.982+.016;x.globalAlpha=p.l;x.strokeStyle=p.z;x.lineWidth=2.6;x.lineCap='round';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.a*5,p.y-p.b*5);x.stroke()}};
+   addEventListener('resize',()=>{if(k.clientWidth!==w)[x,w,h]=fit(k)});
+   if(calm){boom();boom();boom();for(let i=0;i<35;i++)s(-1)}else live(k,s)}
+}
+</script>
+</body>
+</html>

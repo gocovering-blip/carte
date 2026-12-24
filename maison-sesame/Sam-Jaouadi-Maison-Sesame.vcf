@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Jaouadi;Sam;;;
+FN:Sam Jaouadi
+ORG:Maison SÉSAME
+TITLE:Serrurière et coffretière
+TEL;TYPE=CELL:+33664746927
+EMAIL:contact@maisonsesame.com
+URL:https://maisonsesame.com
+ADR;TYPE=WORK:;;19 rue Auguste Chabrières;Paris;;75015;France
+END:VCARD

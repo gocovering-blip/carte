@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Sam Jaouadi, Maison Sésame</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Serrurière et coffretière. Maintenance de serrurerie pour les entreprises, à Paris et en Île-de-France.">
+<meta property="og:title" content="Sam Jaouadi, serrurière · Maison SÉSAME">
+<meta property="og:description" content="Faites défiler : la clé tourne, la porte s’ouvre.">
+<meta property="og:image" content="https://gocovering-blip.github.io/carte/maison-sesame/apercu.jpg">
+<meta name="theme-color" content="#263676">
+<style>
+@font-face{font-family:Cinzel;font-weight:700;src:url(cinzel.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Outfit;font-weight:100 900;src:url(outfit.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--navy:#263676;--teal:#51afa7;--deep:#18736f;--ink:#222f38;--pale:#e3f3f1}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(31px,8vw,50px)}h3{font-weight:600;line-height:1.15;margin:0}p{margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.in{max-width:680px;margin:auto;padding:92px 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.door{height:380svh;position:relative;--k:.2;--t:1;--o:0;--g:0;--x:0}
+.pin{position:sticky;top:0;height:100svh;overflow:hidden;background:#0d1a22;container-type:size;color:#fff}
+.stage{position:absolute;inset:0;perspective:1500px}
+.room{position:absolute;inset:0}
+.room img{width:100%;height:100%;object-fit:cover;object-position:88% 40%;transform:scale(calc(1.18 - var(--o)*.18))}
+.room::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d1a2200 35%,#0d1a22d9 74%,#0d1a22)}
+.say{position:absolute;z-index:1;left:0;right:0;bottom:max(6cqh,34px);max-width:680px;margin:auto;padding:0 24px;opacity:var(--x);transform:translateY(calc((1 - var(--x))*34px))}
+.say p{margin-top:14px;font-size:19px;max-width:34ch}
+.leaf{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;background:var(--navy);backface-visibility:hidden;box-shadow:inset 0 0 90px #0d1a2299}
+.leaf::before{content:"";position:absolute;inset:4cqh 5cqw;border:2px solid #ffffff2e;box-shadow:inset 0 0 0 9px var(--navy),inset 0 0 0 10px #ffffff1f}
+.l{left:0;transform-origin:0 50%;transform:rotateY(calc(var(--o)*98deg))}
+.r{right:0;transform-origin:100% 50%;transform:rotateY(calc(var(--o)*-98deg))}
+.l::before{border-right:0;right:0}.r::before{border-left:0;left:0}
+.face{position:absolute;top:0;width:100cqw;height:100%}.l .face{left:0}.r .face{right:0}
+.lg{position:absolute;left:50%;top:calc(50% - 15cqh);width:min(68cqw,48cqh);aspect-ratio:751/611;transform:translate(-50%,-50%)}
+.lg img{position:absolute;inset:0;width:100%;height:100%}
+.lg .key{transform-origin:50% 68%;transform:translateX(calc((var(--k) - 1)*40%)) scaleY(var(--t))}
+.seam{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;box-shadow:0 0 40px 12px #bdf0ea;opacity:var(--g)}
+.ti{position:absolute;left:0;right:0;top:67cqh;text-align:center;padding:0 38px;opacity:calc(1 - var(--g)*1.6)}
+.ti h1{font-size:clamp(33px,9.2cqw,58px)}.ti p{font-size:19px;margin-top:8px}
+.cue{position:absolute;left:0;right:0;bottom:max(6.5cqh,32px);text-align:center;font-size:16px;opacity:calc(1 - var(--g)*2)}
+.cue i{display:block;width:2px;height:24px;background:var(--teal);margin:8px auto 0;transform-origin:top;animation:cue 1.8s infinite}
+@keyframes cue{0%{transform:scaleY(0)}60%,100%{transform:none}}
+@media(max-height:560px){.cue{display:none}.ti{top:64cqh}}
+</style>
+<section class="door" id="door"><div class="pin"><div class="stage">
+  <div class="room"><img src="photo.jpg" alt="Serrurière au travail sur la serrure d’une porte"></div>
+  <div class="say"><h2>Une panne de serrure, ça se voit venir.</h2><p>J’entretiens les portes, serrures et accès des entreprises avant qu’ils ne lâchent.</p></div>
+  <div class="leaf l"><div class="face"><div class="lg"><img src="maison.png" alt=""><img class="key" src="cle.png" alt=""></div></div></div>
+  <div class="leaf r"><div class="face"><div class="lg"><img src="maison.png" alt="Logo Maison Sésame, une maison et une clé"><img class="key" src="cle.png" alt=""></div></div></div>
+  <div class="seam"></div>
+  <div class="ti"><h1>Sam Jaouadi</h1><p>Serrurière et coffretière<br>Maison SÉSAME</p></div>
+  <div class="cue">Faites défiler pour tourner la clé<i></i></div>
+</div></div></section>
+
+<style>
+.pa{background:#fff}.pa h2{color:var(--navy);margin-bottom:54px}
+.li{position:relative;padding-left:52px}
+.li::before,.li i{content:"";position:absolute;left:11px;top:8px;bottom:0;width:8px;border-radius:9px;background:var(--pale)}
+.li i{background:var(--teal);transform-origin:top;transform:scaleY(var(--p,0))}
+.st{position:relative;padding-bottom:62px}.st:last-child{padding-bottom:6px}
+.st::before{content:"";position:absolute;left:-52px;top:2px;width:30px;height:30px;border-radius:50%;background:#fff;border:7px solid var(--pale);transition:border-color .4s;z-index:1}
+.st.on::before{border-color:var(--navy)}
+.st h3{font-size:clamp(25px,6.6vw,34px)}.st p{margin-top:8px}
+</style>
+<section class="pa"><div class="in">
+  <h2>Je n’ai pas toujours eu une clé en main</h2>
+  <div class="li" id="li"><i></i>
+    <div class="st"><h3>Air France</h3><p>Hôtesse de l’air, à l’international.</p></div>
+    <div class="st"><h3>Renault, 16 ans</h3><p>RH, marketing, communication et gestion de projets. J’y ai appris une chose : on n’attend pas que la ligne s’arrête pour l’entretenir.</p></div>
+    <div class="st"><h3>2018, la serrurerie</h3><p>Je repasse un bac, pro cette fois, puis je me spécialise en coffres-forts. Je deviens la première femme serrurière et coffretière de France.</p></div>
+  </div>
+</div></section>
+
+<style>
+.an{height:330svh;background:var(--deep);color:#fff;position:relative}
+.an .pn{position:sticky;top:0;height:100svh;display:grid;align-content:center;gap:min(4svh,34px);max-width:728px;margin:auto;padding:20px 24px}
+.fo{display:grid}.fo>div{grid-area:1/1;opacity:0;transform:translateY(24px);transition:.45s}.fo>.on{opacity:1;transform:none}
+.fo b{font-size:min(30svh,210px);line-height:.82;font-weight:600;display:inline-block;margin-right:14px}
+.fo span{font-size:24px;font-weight:500}.fo h3{font-size:30px;margin-top:16px}.fo p{margin-top:4px;max-width:36ch}
+.mo{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 10px;text-align:center;font-size:14px}
+.mo div div{height:min(11svh,86px);background:#fff;perspective:260px;margin-bottom:4px}
+.mo u{display:block;height:100%;background:#115552;border:2px solid #ffffff40;transform-origin:0 50%;transition:transform .7s cubic-bezier(.4,0,.2,1);position:relative}
+.mo u::after{content:"";position:absolute;right:14%;top:50%;width:6px;height:6px;border-radius:50%;background:#fff}
+.mo .on u{transform:rotateY(-68deg)}
+</style>
+<section class="an" id="an"><div class="pn">
+  <h2>Combien de visites dans l’année&nbsp;?</h2>
+  <div class="fo">
+    <div><b>1</b><span>visite</span><h3>CityZEN</h3><p>La base, pour moins de dix bâtiments.</p></div>
+    <div><b>2</b><span>visites</span><h3>KaiZEN</h3><p>Un suivi tous les six mois, pour un parc plus important.</p></div>
+    <div><b>4</b><span>visites</span><h3>ZENith</h3><p>Pour les sites très exigeants. Je n’en prends que 20.</p></div>
+  </div>
+  <div class="mo" id="mo" aria-hidden="true"></div>
+</div></section>
+
+<style>
+.se{background:var(--pale)}.se h2{color:var(--navy);margin-bottom:26px}
+.se a{display:block;padding:24px 0;border-top:2px solid #26367633;text-decoration:none}
+.se h3{font-size:clamp(25px,6.8vw,36px);color:var(--navy)}.se p{margin-top:6px}
+.se a:hover h3{color:var(--deep)}
+</style>
+<section class="se"><div class="in">
+  <h2>Ce que je fais pour vous</h2>
+  <a href="https://maisonsesame.com/services/maintenance-preventive"><h3>Maintenance</h3><p>Des visites planifiées et un compte rendu écrit à chaque passage.</p></a>
+  <a href="https://maisonsesame.com/services/serrurerie-b2b"><h3>Serrurerie d’entreprise</h3><p>Portes, serrures, ferme-portes : je répare avant de remplacer.</p></a>
+  <a href="https://maisonsesame.com/services/basse-tension"><h3>Contrôle d’accès</h3><p>Savoir qui entre, où et quand.</p></a>
+  <a href="https://maisonsesame.com/services/coffres-forts"><h3>Coffres-forts</h3><p>Le bon modèle, bien ancré, avec votre code.</p></a>
+</div></section>
+
+<style>
+.fin{background:var(--navy);color:#fff;text-align:center}
+.fin .logo{position:relative;width:170px;aspect-ratio:751/611;margin:0 auto 26px}.fin .logo img{position:absolute;inset:0;width:100%}
+.fin .l{display:grid;margin:30px 0;text-align:start}
+.fin .l a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:16px 0;border-bottom:1px solid #ffffff59;text-decoration:none}
+.fin .l b{font-weight:600;overflow-wrap:anywhere}
+.save{display:grid;place-items:center;min-height:64px;background:var(--teal);color:#0d1a22;font-weight:600;font-size:20px;text-decoration:none}
+.fin small{display:block;margin-top:26px;font-size:16px}
+</style>
+<section class="fin"><div class="in">
+  <div class="logo"><img src="maison.png" alt=""><img src="cle.png" alt=""></div>
+  <h2>Gardez ma clé sous la main</h2>
+  <div class="l">
+    <a href="tel:+33664746927"><span>Téléphone</span><b>06 64 74 69 27</b></a>
+    <a href="mailto:contact@maisonsesame.com"><span>Mail</span><b>contact@maisonsesame.com</b></a>
+    <a href="https://maisonsesame.com"><span>Site</span><b>maisonsesame.com</b></a>
+    <a href="https://www.linkedin.com/in/sam-de-maison-sesame/"><span>LinkedIn</span><b>Sam de Maison SÉSAME</b></a>
+  </div>
+  <a class="save" href="Sam-Jaouadi-Maison-Sesame.vcf" download>Enregistrer mon contact</a>
+  <small>19 rue Auguste Chabrières, 75015 Paris</small>
+</div></section>
+
+<script>
+{
+  const $=i=>document.getElementById(i),c=x=>Math.max(0,Math.min(1,x)),e=x=>x<.5?4*x*x*x:1-(-2*x+2)**3/2;
+  const door=$('door'),an=$('an'),li=$('li'),F=[...an.querySelectorAll('.fo>div')],S=[...li.querySelectorAll('.st')];
+  $('mo').innerHTML=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'].map(m=>`<div><div><u></u></div>${m}</div>`).join('');
+  const M=[...$('mo').children],V=[[0],[0,6],[0,3,6,9]];
+  let q=0;
+  const prog=s=>{const r=s.getBoundingClientRect();return c(-r.top/(r.height-innerHeight))};
+  const draw=()=>{q=0;
+    const p=prog(door),s=door.style;
+    s.setProperty('--k',.2+.8*e(c(p/.26)));
+    s.setProperty('--t',Math.cos(Math.PI*2*e(c((p-.28)/.2))));
+    s.setProperty('--g',c((p-.42)/.08));
+    const o=e(c((p-.5)/.34));s.setProperty('--o',o);
+    door.querySelector('.seam').style.display=o>.02?'none':'';
+    s.setProperty('--x',c((p-.76)/.14));
+    const n=Math.min(2,Math.floor(prog(an)*3));
+    F.forEach((f,i)=>f.classList.toggle('on',i===n));M.forEach((m,i)=>m.classList.toggle('on',V[n].includes(i)));
+    const r=li.getBoundingClientRect(),y=innerHeight*.62-r.top;li.style.setProperty('--p',c(y/r.height));
+    S.forEach(x=>x.classList.toggle('on',y>x.offsetTop));
+  };
+  const ask=()=>{q=q||requestAnimationFrame(draw)};
+  addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);draw();
+}
+</script>
+</body>
+</html>
