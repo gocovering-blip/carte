@@ -41,11 +41,11 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--or);outline-offset:3px}
 @keyframes ta{from{transform:rotate(-3deg)}to{transform:rotate(4deg) translateY(1.5%)}}
 .ond{position:absolute;left:-60%;width:220%;height:36cqh;top:66cqh}
 .ond svg{width:100%;height:100%;display:block}
-.zl{position:absolute;left:50%;top:85cqh;width:min(36cqw,150px);transform:translateX(-50%)}
+.zl{position:absolute;left:50%;bottom:calc(max(2.5cqh,14px) + 66px);width:min(36cqw,150px);transform:translateX(-50%)}
 .cue{position:absolute;left:0;right:0;bottom:max(2.5cqh,14px);text-align:center;font-size:15px;opacity:calc(1 - var(--f))}
 .cue i{display:block;width:2px;height:24px;background:var(--or);margin:8px auto 0;transform-origin:top;animation:cue 1.8s infinite}
 @keyframes cue{0%{transform:scaleY(0)}60%,100%{transform:none}}
-@media(max-height:560px){.cue{display:none}}
+@media(max-height:760px){.cue i{display:none}.zl{bottom:calc(max(2.5cqh,14px) + 32px)}}@media(max-height:560px){.cue{display:none}}
 </style>
 <section class="mer" id="mer"><div class="pin">
   <div class="aube"></div>
