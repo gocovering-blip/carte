@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Belles fêtes, Zenacom Conseil</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Laurent Lebaillif et Zenacom Conseil vous souhaitent de belles fêtes. Cap sur 2027.">
+<meta property="og:title" content="Belles fêtes · Zenacom Conseil">
+<meta property="og:description" content="Montez à bord et faites défiler : cap sur 2027.">
+<meta property="og:image" content="https://gocovering-blip.github.io/carte/zenacom-conseil-fetes/apercu.jpg">
+<meta name="theme-color" content="#040b18">
+<style>
+@font-face{font-family:Barlow;font-weight:700;src:url(barlow-ext.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02FF}
+@font-face{font-family:Barlow;font-weight:700;src:url(barlow.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:Mont;font-weight:100 900;src:url(montserrat-ext.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02FF}
+@font-face{font-family:Mont;font-weight:100 900;src:url(montserrat.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+:root{color-scheme:light;--nuit:#040b18;--rouge:#ea2600;--creme:#fbefe6;--or:#ffc857}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--nuit);color:var(--creme);font:500 17px/1.5 Mont,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Barlow,"Arial Narrow",sans-serif;font-weight:700;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(42px,11.4vw,76px)}p{margin:0}img{display:block}
+a{color:inherit}a:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.in{max-width:720px;margin:auto;padding:88px 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mer{height:400svh;position:relative;--p:0;--j:0;--f:0;--s:0;--x:0}
+.pin{position:sticky;top:0;height:100svh;overflow:hidden;background:linear-gradient(#040b18,#12264a 62%,#24457a 74%);container-type:size}
+.aube{position:absolute;inset:0;background:linear-gradient(#4f5f96,#d98c94 34%,#ffb27a 56%,#ffd694 74%);opacity:var(--j)}
+.pin canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.et{position:absolute;left:50%;top:8cqh;width:min(26cqw,130px);transform:translateX(-50%) rotate(calc(var(--p)*180deg));opacity:calc(1 - var(--j)*1.4)}
+.an{position:absolute;left:0;right:0;top:72cqh;text-align:center;font:700 min(54cqw,56cqh)/.8 Barlow,sans-serif;letter-spacing:-.02em;color:var(--rouge);transform:translateY(calc(var(--s)*-62cqh + 6cqh))}
+.tx{position:absolute;left:0;right:0;top:22cqh;text-align:center;padding:0 24px;opacity:calc(1 - var(--f))}
+.tx h1{font-size:clamp(66px,19cqw,130px)}.tx p{margin-top:12px;font-size:18px}
+.b2{position:absolute;left:0;right:0;top:6cqh;text-align:center;font:700 min(17cqw,12cqh)/1 Barlow,sans-serif;color:var(--nuit);opacity:var(--x)}
+.bat{position:absolute;left:0;top:70cqh;width:min(62cqw,44cqh);transform:translate(calc(-30cqw + var(--p)*100cqw),-84%);will-change:transform}
+.bat svg{display:block;width:100%;animation:ta 5s ease-in-out infinite alternate;transform-origin:50% 92%}
+@keyframes ta{from{transform:rotate(-3deg)}to{transform:rotate(4deg) translateY(1.5%)}}
+.ond{position:absolute;left:-60%;width:220%;height:36cqh;top:66cqh}
+.ond svg{width:100%;height:100%;display:block}
+.zl{position:absolute;left:50%;top:85cqh;width:min(36cqw,150px);transform:translateX(-50%)}
+.cue{position:absolute;left:0;right:0;bottom:max(2.5cqh,14px);text-align:center;font-size:15px;opacity:calc(1 - var(--f))}
+.cue i{display:block;width:2px;height:24px;background:var(--or);margin:8px auto 0;transform-origin:top;animation:cue 1.8s infinite}
+@keyframes cue{0%{transform:scaleY(0)}60%,100%{transform:none}}
+@media(max-height:560px){.cue{display:none}}
+</style>
+<section class="mer" id="mer"><div class="pin">
+  <div class="aube"></div>
+  <svg class="et" viewBox="-80 -80 160 160" aria-hidden="true"><path d="M0-76 11-11 76 0 11 11 0 76-11 11-76 0-11-11Z" fill="#ffc857"></path><path d="M0-34 8-8 34 0 8 8 0 34-8 8-34 0-8-8Z" fill="#fff3d1" transform="rotate(45)"></path></svg>
+  <canvas id="neige" aria-hidden="true"></canvas>
+  <div class="tx"><h1>Belles fêtes</h1><p>Un petit mot de Laurent Lebaillif</p></div>
+  <div class="b2">Cap sur</div>
+  <div class="an">2027</div>
+  <div class="ond" id="o1"><svg viewBox="0 0 2000 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q125 0 250 40T500 40 750 40 1000 40 1250 40 1500 40 1750 40 2000 40V300H0Z" fill="#17335c"></path></svg></div>
+  <div class="bat"><svg viewBox="560 20 440 640" aria-hidden="true"><path d="M762 176C700 300 650 420 628 520 676 530 724 528 762 520Z" fill="#fbefe6"></path><path d="M782 160C868 268 934 400 948 512 892 530 834 530 782 520Z" fill="#ea2600"></path><path d="M782 330C838 346 884 348 915 392L931 436C888 398 836 392 782 384Z" fill="#fbefe6"></path><rect x="768" y="120" width="8" height="440" rx="4" fill="#fbefe6"></rect><path d="M776 120 830 138 776 156Z" fill="#ffc857"></path><path d="M600 556H968C946 612 906 634 852 634H690C648 628 616 598 600 556Z" fill="#fbefe6"></path><path d="M606 570H962L954 588H616Z" fill="#ea2600"></path></svg></div>
+  <div class="ond" id="o2" style="top:71cqh"><svg viewBox="0 0 2000 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q100 5 200 40T400 40 600 40 800 40 1000 40 1200 40 1400 40 1600 40 1800 40 2000 40V300H0Z" fill="#ea2600"></path></svg></div>
+  <div class="ond" id="o3" style="top:77cqh"><svg viewBox="0 0 2000 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q125 5 250 40T500 40 750 40 1000 40 1250 40 1500 40 1750 40 2000 40V300H0Z" fill="#040b18"></path></svg></div>
+  <img class="zl" src="zenacom.png" alt="Zenacom Conseil">
+  <div class="cue">Faites défiler pour lever l’ancre<i></i></div>
+</div></section>
+
+<style>
+.ve{height:420svh;position:relative;background:var(--creme);color:var(--nuit)}
+.ve .pn{position:sticky;top:0;height:100svh;display:grid;align-content:center;justify-items:center;gap:min(4svh,34px);max-width:768px;margin:auto;padding:20px 24px;text-align:center;overflow:hidden}
+.ve h2{font-size:clamp(36px,9.6vw,64px)}
+.ve svg{width:min(70vw,40svh);overflow:visible;display:block}
+.ve text{font:700 34px Barlow,sans-serif;text-anchor:middle;fill:var(--creme);transition:fill .3s}.ve text.on{fill:var(--or)}
+#ai{transition:transform .8s cubic-bezier(.3,1.7,.5,1)}
+.vo{display:grid;grid-template-columns:minmax(0,1fr);width:100%}.vo>div{grid-area:1/1;opacity:0;transform:translateY(22px);transition:.4s}.vo>.on{opacity:1;transform:none}
+.vo h3{font-size:clamp(46px,13vw,84px);color:var(--rouge)}.vo p{margin-top:8px;font-size:19px}
+</style>
+<section class="ve" id="ve"><div class="pn">
+  <h2>Quatre vents pour vous porter</h2>
+  <svg viewBox="-200 -200 400 400" aria-hidden="true"><circle r="196" fill="#040b18"></circle><circle r="138" fill="none" stroke="#fbefe6" stroke-opacity=".3" stroke-width="2"></circle><g id="gr"></g>
+    <g id="ca"><text y="-147">N</text><text x="162" y="12">E</text><text y="172">S</text><text x="-162" y="12">O</text></g>
+    <g id="ai"><path d="M0-130 21 0H-21Z" fill="#ff3c17"></path><path d="M0 130 21 0H-21Z" fill="#fbefe6"></path><circle r="11" fill="#040b18" stroke="#fbefe6" stroke-width="5"></circle></g></svg>
+  <div class="vo" id="vo">
+    <div><h3>Un cap clair</h3><p>et l’envie de le tenir.</p></div>
+    <div><h3>De belles rencontres</h3><p>celles qui changent la route.</p></div>
+    <div><h3>Du temps à quai</h3><p>avec ceux que vous aimez.</p></div>
+    <div><h3>La santé</h3><p>le seul vent dont on ne peut pas se passer.</p></div>
+  </div>
+</div></section>
+
+<style>
+.ny{position:relative;min-height:100svh;display:grid;place-items:center;align-content:center;text-align:center;padding:40px 20px;overflow:hidden;background:var(--nuit)}
+.ny canvas{position:absolute;inset:0;width:100%;height:100%}.ny h2,.ny p{position:relative}
+.ny h2{font-size:clamp(76px,24vw,190px);line-height:.86}.ny p{font-size:19px;max-width:30ch;margin-top:24px}
+</style>
+<section class="ny"><canvas id="feu" aria-hidden="true"></canvas><h2>Bonne année 2027</h2><p>Merci pour le bout de route fait ensemble cette année.</p></section>
+
+<style>
+.of{background:var(--creme);color:var(--nuit)}
+.of h2{margin-bottom:36px}
+.of .o{padding:30px 0;border-top:2px solid #040b1826}
+.of .o img{width:min(62vw,300px)}.of .o p{margin-top:16px;font-size:18px;max-width:40ch}
+.of .n{background:var(--nuit);color:var(--creme);margin:0 -24px;padding:34px 24px;border:0}
+</style>
+<section class="of"><div class="in">
+  <h2>Et si votre entreprise partait du bon pied ?</h2>
+  <div class="o"><img src="hoko.png" alt="HŌKŌ"><p>Le diagnostic stratégique : 40 critères, un score sur 100, 10 actions prioritaires et un plan sur 90 jours.</p></div>
+  <div class="o n"><img src="zenacom.png" alt="Zenacom Conseil"><p>L’accompagnement : positionnement de marque, identité visuelle, coaching et formation.</p></div>
+</div></section>
+
+<style>
+.fin{background:var(--rouge);color:#fff}
+.fin h2{font-size:clamp(50px,14.5vw,104px);line-height:.92}.fin .q{margin-top:10px;font-size:18px}
+.fin .l{display:grid;margin:30px 0}
+.fin .l a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:15px 0;border-bottom:2px solid #ffffff5c;text-decoration:none}
+.fin .l b{font-weight:700;overflow-wrap:anywhere}
+.save{display:grid;place-items:center;min-height:66px;background:var(--nuit);color:#fff;font-weight:700;font-size:19px;text-decoration:none}
+</style>
+<section class="fin"><div class="in">
+  <h2>Laurent Lebaillif</h2><p class="q">Consultant en communication, Zenacom Conseil</p>
+  <div class="l">
+    <a href="tel:+33660216345"><span>Téléphone</span><b>06 60 21 63 45</b></a>
+    <a href="mailto:laurent.lebaillif@zenacom-conseil.fr"><span>Mail</span><b>laurent.lebaillif@zenacom-conseil.fr</b></a>
+    <a href="https://www.instagram.com/zenacom_conseil/"><span>Instagram</span><b>@zenacom_conseil</b></a>
+  </div>
+  <a class="save" href="Laurent-Lebaillif-Zenacom.vcf" download>Enregistrer mon contact</a>
+</div></section>
+
+<script>
+{
+  const $=i=>document.getElementById(i),c=x=>Math.max(0,Math.min(1,x)),e=x=>x<.5?4*x*x*x:1-(-2*x+2)**3/2;
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,mer=$('mer'),ve=$('ve'),V=[...$('vo').children],T=[...$('ca').children],O=[$('o1'),$('o2'),$('o3')];
+  $('gr').innerHTML=Array.from({length:72},(_,i)=>`<path d="M0-188V${i%9?-179:-170}" transform="rotate(${i*5})" stroke="#fbefe6" stroke-width="${i%9?2:4}"/>`).join('');
+  const prog=s=>{const r=s.getBoundingClientRect();return c(-r.top/(r.height-innerHeight))};
+  let q=0;
+  const draw=()=>{q=0;
+    const p=prog(mer),s=mer.style;
+    s.setProperty('--p',.32+p*.36);s.setProperty('--f',c((p-.16)/.14));s.setProperty('--j',e(c((p-.3)/.4)));
+    s.setProperty('--s',e(c((p-.36)/.44)));s.setProperty('--x',c((p-.72)/.12));
+    O.forEach((o,i)=>o.style.transform=`translateX(${[-9,14,-20][i]*p}%)`);
+    const n=Math.min(3,Math.floor(prog(ve)*4));
+    $('ai').style.transform=`rotate(${n*90}deg)`;
+    V.forEach((v,i)=>v.classList.toggle('on',i===n));T.forEach((t,i)=>t.classList.toggle('on',i===n));
+  };
+  const ask=()=>{q=q||requestAnimationFrame(draw)};
+  addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);draw();
+
+  const fit=k=>{const d=Math.min(devicePixelRatio||1,2),w=k.clientWidth,h=k.clientHeight;k.width=w*d;k.height=h*d;const x=k.getContext('2d');x.scale(d,d);return[x,w,h]};
+  const live=(el,step)=>{let on=false,r=0;const f=n=>{if(!on)return;step(n);r=requestAnimationFrame(f)};
+    new IntersectionObserver(s=>{const v=s[0].isIntersecting;if(v&&!on){on=true;r=requestAnimationFrame(f)}else if(!v){on=false;cancelAnimationFrame(r)}}).observe(el)};
+  {const k=$('neige');let[x,w,h]=fit(k);
+   const F=Array.from({length:80},()=>({x:Math.random(),y:Math.random(),r:1+Math.random()*3,v:.0006+Math.random()*.0014,p:Math.random()*6}));
+   const s=n=>{x.clearRect(0,0,w,h);x.fillStyle='#fff';for(const f of F){if(!calm)f.y=(f.y+f.v)%1.03;x.globalAlpha=.3+f.r/8;x.beginPath();x.arc(f.x*w+Math.sin(n/1400+f.p)*12,f.y*h,f.r,0,7);x.fill()}};
+   addEventListener('resize',()=>{if(k.clientWidth!==w){[x,w,h]=fit(k);s(0)}});calm?s(0):live(k,s)}
+  {const k=$('feu');let[x,w,h]=fit(k),P=[],next=0;const K=['#ffc857','#ff5a3c','#ffffff','#f7a58f'];
+   const boom=()=>{const X=w*(.12+Math.random()*.76),Y=h*(.08+Math.random()*.3),z=K[Math.random()*4|0],s=Math.min(w,700)/135;for(let i=0;i<44;i++){const a=i/44*6.283,v=s*(.6+Math.random()*.5);P.push({x:X,y:Y,a:Math.cos(a)*v,b:Math.sin(a)*v,l:1,z})}};
+   const s=n=>{if(n>next){boom();next=n+650+Math.random()*500}x.clearRect(0,0,w,h);P=P.filter(p=>(p.l-=.013)>0);
+     for(const p of P){p.x+=p.a;p.y+=p.b;p.a*=.982;p.b=p.b*.982+.016;x.globalAlpha=p.l;x.strokeStyle=p.z;x.lineWidth=2.6;x.lineCap='round';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.a*5,p.y-p.b*5);x.stroke()}};
+   addEventListener('resize',()=>{if(k.clientWidth!==w)[x,w,h]=fit(k)});
+   if(calm){boom();boom();boom();for(let i=0;i<35;i++)s(-1)}else live(k,s)}
+}
+</script>
+</body>
+</html>
